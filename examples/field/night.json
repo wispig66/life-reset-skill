@@ -1,0 +1,20 @@
+{
+  "op": "export",
+  "format": "ics",
+  "tz": "Asia/Taipei",
+  "start": "2027-01-05",
+  "days": 2,
+  "options": {
+    "full_day": {
+      "write": "16:00",
+      "avoid": "18:40",
+      "replay": "21:10",
+      "direction": "23:25",
+      "priority": "01:20",
+      "protect": "03:10",
+      "energy": "05:35",
+      "close": "07:00"
+    },
+    "questions": true
+  }
+}

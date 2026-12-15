@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img"><title>执行样例 · 行动清单、夜班提醒与一周记录</title><g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="960" height="364" rx="18" fill="#193743"/>
+<text x="38" y="42" font-size="15" fill="#a9e0cd" font-weight="600" letter-spacing="2">01   /   PLAN</text>
+<text x="350" y="42" font-size="15" fill="#ffb46f" font-weight="600" letter-spacing="2">02   /   CALENDAR</text>
+<text x="662" y="42" font-size="15" fill="#a9e0cd" font-weight="600" letter-spacing="2">03   /   CHECK-IN</text>
+<rect x="20" y="65" width="296" height="276" rx="12" fill="#f9f5ec"/>
+<text x="40" y="106" font-size="24" fill="#142e37" font-weight="700" >周二行动清单</text>
+<path d="M40 125h256" stroke="#d4cebf" stroke-width="1" stroke-linecap="round" fill="none" />
+<rect x="332" y="65" width="296" height="276" rx="12" fill="#f7e8d4"/>
+<text x="352" y="106" font-size="24" fill="#142e37" font-weight="700" >跨午夜的夜班</text>
+<path d="M352 125h256" stroke="#d4cebf" stroke-width="1" stroke-linecap="round" fill="none" />
+<rect x="644" y="65" width="296" height="276" rx="12" fill="#f9f5ec"/>
+<text x="664" y="106" font-size="24" fill="#142e37" font-weight="700" >五次午休</text>
+<path d="M664 125h256" stroke="#d4cebf" stroke-width="1" stroke-linecap="round" fill="none" />
+<text x="40" y="157" font-size="18" fill="#b74224" font-weight="700" >08:10</text>
+<text x="107" y="157" font-size="20" fill="#142e37" font-weight="600" >核对岗位说明</text>
+<text x="40" y="189" font-size="17" fill="#486267" font-weight="400" >忙时 · 圈出一个关键条件</text>
+<text x="40" y="231" font-size="18" fill="#b74224" font-weight="700" >12:20</text>
+<text x="107" y="231" font-size="20" fill="#142e37" font-weight="600" >确认到岗要求</text>
+<text x="40" y="263" font-size="17" fill="#486267" font-weight="400" >忙时 · 起草一句问题</text>
+<text x="40" y="314" font-size="16" fill="#1c565a" font-weight="600" >底线 · 晚饭时间不处理求职消息</text>
+<circle cx="361" cy="152" r="4" fill="#b74224"/>
+<text x="375" y="158" font-size="18" fill="#142e37" font-weight="600" >16:00</text>
+<text x="452" y="158" font-size="18" fill="#142e37" font-weight="400" >醒后私写</text>
+<circle cx="361" cy="190" r="4" fill="#b74224"/>
+<text x="375" y="196" font-size="18" fill="#142e37" font-weight="600" >23:25</text>
+<text x="452" y="196" font-size="18" fill="#142e37" font-weight="400" >第三次观察</text>
+<circle cx="361" cy="228" r="4" fill="#1c565a"/>
+<text x="375" y="234" font-size="18" fill="#142e37" font-weight="600" >01:20</text>
+<text x="452" y="234" font-size="18" fill="#142e37" font-weight="400" >第四次观察</text>
+<circle cx="361" cy="266" r="4" fill="#1c565a"/>
+<text x="375" y="272" font-size="18" fill="#142e37" font-weight="600" >07:00</text>
+<text x="452" y="272" font-size="18" fill="#142e37" font-weight="400" >睡前收束</text>
+<text x="352" y="314" font-size="16" fill="#b74224" font-weight="600" >共 8 个时点 · 台北时间</text>
+<text x="665" y="154" font-size="17" fill="#486267" font-weight="400" >周一</text>
+<rect x="728" y="143" width="80" height="7" rx="3" fill="#e6e1d7"/>
+<rect x="728" y="143" width="80" height="7" rx="3" fill="#1c565a"/>
+<text x="841" y="154" font-size="17" fill="#1c565a" font-weight="600" >完成</text>
+<text x="665" y="183" font-size="17" fill="#486267" font-weight="400" >周二</text>
+<rect x="728" y="172" width="80" height="7" rx="3" fill="#e6e1d7"/>
+<text x="841" y="183" font-size="17" fill="#b74224" font-weight="600" >未知</text>
+<text x="665" y="212" font-size="17" fill="#486267" font-weight="400" >周三</text>
+<rect x="728" y="201" width="80" height="7" rx="3" fill="#e6e1d7"/>
+<rect x="728" y="201" width="36" height="7" rx="3" fill="#a8b6ae"/>
+<text x="841" y="212" font-size="17" fill="#486267" font-weight="600" >免做</text>
+<text x="665" y="241" font-size="17" fill="#486267" font-weight="400" >周四</text>
+<rect x="728" y="230" width="80" height="7" rx="3" fill="#e6e1d7"/>
+<rect x="728" y="230" width="36" height="7" rx="3" fill="#a8b6ae"/>
+<text x="841" y="241" font-size="17" fill="#486267" font-weight="600" >免做</text>
+<text x="665" y="270" font-size="17" fill="#486267" font-weight="400" >周五</text>
+<rect x="728" y="259" width="80" height="7" rx="3" fill="#e6e1d7"/>
+<rect x="728" y="259" width="36" height="7" rx="3" fill="#a8b6ae"/>
+<text x="841" y="270" font-size="17" fill="#486267" font-weight="600" >免做</text>
+<text x="664" y="314" font-size="16" fill="#1c565a" font-weight="600" >下一周 · 12:20  改到  08:10</text>
+</g></svg>

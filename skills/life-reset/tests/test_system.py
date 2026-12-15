@@ -322,6 +322,23 @@ class System(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "schema"):
             self.view()
 
+    def test_markdown_plan_is_readable_and_actions_come_first(self):
+        self.new()
+        q = self.export("md")
+        run(q, True)
+        page = Path(q["out"]).read_text(encoding="utf8")
+        self.assertNotIn(chr(96), page)
+        self.assertLess(page.index("- [ ]"), page.index(PLAN["year"]))
+        self.assertIn("**忙时** 圈词", page)
+
+    def test_markdown_handles_literal_markup_as_inert_text(self):
+        from reset import inline
+
+        for raw in ("![x](https://example.org)", "<img src=x>", "@name", "x | y",
+                    "www.example.org", "[x]", "#42", chr(96) * 3 + "html"):
+            fence = chr(96) * (1 + max((len(x) for x in re.findall(chr(96) + "+", raw)), default=0))
+            self.assertEqual(inline(raw), fence + " " + raw + " " + fence)
+
     def test_new_file_and_link_boundaries(self):
         self.new()
         q = self.export("md")

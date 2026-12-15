@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" width="960" height="272" role="img"><title>Two replies to the same job search question</title><g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="960" height="272" rx="18" fill="#f9f5ec"/>
+<rect x="0" y="125" width="960" height="147" rx="18" fill="#1c565a"/>
+<rect x="0" y="124" width="960" height="22" rx="0" fill="#1c565a"/>
+<text x="33" y="40" font-size="16" fill="#b74224" font-weight="600" letter-spacing="2">01</text>
+<text x="33" y="78" font-size="23" fill="#142e37" font-weight="700" >General AI</text>
+<text x="33" y="167" font-size="16" fill="#ffb46f" font-weight="600" letter-spacing="2">02</text>
+<text x="33" y="205" font-size="23" fill="#fffaf0" font-weight="700" >Life Reset</text>
+<path d="M189 29v65" stroke="#d9cbb9" stroke-width="1.3" stroke-linecap="round" fill="none" />
+<path d="M189 153v88" stroke="#528080" stroke-width="1.3" stroke-linecap="round" fill="none" />
+<text x="221" y="51" font-size="21" fill="#142e37" font-weight="500" >You can send the line you wrote yesterday. For a simple version,</text>
+<text x="221" y="87" font-size="21" fill="#142e37" font-weight="500" >try “Hi, how many days a week is this role usually in the office? Thanks!”</text>
+<text x="221" y="167" font-size="21" fill="#fffaf0" font-weight="500" >Go back to the moment you finished writing that message. If what</text>
+<text x="221" y="202" font-size="21" fill="#fffaf0" font-weight="500" >mattered most was finding out whether you could make it home</text>
+<text x="221" y="237" font-size="21" fill="#fffaf0" font-weight="500" >for dinner, what would you have done with it?</text>
+</g></svg>

@@ -16,7 +16,9 @@ from store import create, digest, journal, regular, target, write_new
 
 
 def inline(s):
-    # Keep all user-supplied text inside a literal span, even in HTML-enabled readers.
+    # Restrict plain rendering to non-markup characters. Keep arbitrary input literal.
+    if re.fullmatch(r"[a-zA-Z0-9\u3400-\u9fff ，。、：？！；（）「」《》–—·:]+", s):
+        return s
     fence = "\x60" * (1 + max((len(t) for t in re.findall("\x60+", s)), default=0))
     return fence + " " + s + " " + fence
 
@@ -30,38 +32,36 @@ def markdown(plan, rows, tz, version, check):
         "excused": "免做",
         "": "待记录",
     }
-    lines = [
-        "# 这段时间要守住的事",
-        "",
-        f"第 {version} 版 · {tz}",
-        "",
-        "一年后想看见 " + inline(plan["year"]),
-        "",
-        "本月交付 " + inline(plan["month"]),
-        "",
-        "留给自己的底线 " + inline(plan["guard"]),
-        "",
-    ]
-    if check:
-        lines.extend(["下次回看 " + inline(check), ""])
-    for a in plan["levers"]:
-        lines.extend(
-            [
-                "## " + inline(a["task"]),
-                "",
-                inline(a["cue"]) + " · 做到 " + inline(a["proof"]),
-                "",
-                "忙时可以 " + inline(a["minimum"]),
-                "",
-            ]
-        )
-    lines.extend(["## 计划日", ""])
+    lines = ["# 行动清单", "", f"第 {version} 版 · {tz}", ""]
     for r in rows:
         status = r["status"]
         box = "[x] " if status == "done" else ("[ ] " if not status else "")
         lines.append(
             f"- {box}{r['date']}  " + inline(r["task"]) + " · " + names[status]
         )
+    for a in plan["levers"]:
+        lines.extend(
+            [
+                "",
+                "## " + inline(a["task"]),
+                "",
+                "- **时段** " + inline(a["cue"]),
+                "- **完成** " + inline(a["proof"]),
+                "- **忙时** " + inline(a["minimum"]),
+            ]
+        )
+    lines.extend(
+        [
+            "",
+            "## 这段时间要守住的事",
+            "",
+            "- **一年后** " + inline(plan["year"]),
+            "- **本月** " + inline(plan["month"]),
+            "- **底线** " + inline(plan["guard"]),
+        ]
+    )
+    if check:
+        lines.append("- **下次回看** " + inline(check))
     return ("\n".join(lines) + "\n").encode()
 
 

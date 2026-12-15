@@ -4,6 +4,17 @@
 
 想先体验一次，可以从[纸笔练习](worksheet.md)开始。聊天只需要支持 Agent Skills 的工具。导出日历、写入本地档案或读写表格时，再配置 [Python 环境](verification.md)。
 
+## 从私有仓库安装
+
+有访问权时，确认已登录 [GitHub CLI](https://cli.github.com/)，在一个还没有同名目录的位置执行。第二行需要 Node.js 和 npx。
+
+```bash
+gh repo clone wispig66/life-reset-skill
+npx skills add ./life-reset-skill/skills/life-reset -g
+```
+
+已经克隆过就从本地根目录继续。若远程安装遇到鉴权错误，先确认浏览器能打开仓库。可以在 GitHub 上选 Code → Download ZIP，再按下文安装。请勿把访问令牌粘贴到聊天或命令行中。
+
 ## 用 Skills CLI 安装
 
 解压仓库，进入能看到 `skills/life-reset/SKILL.md` 的目录。安装前可以先读[技能入口](../skills/life-reset/SKILL.md)，再用 [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) 检查它能发现哪些技能。需要 Node.js 和 npx，首次下载 CLI 通常需要联网。

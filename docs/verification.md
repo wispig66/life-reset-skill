@@ -55,6 +55,27 @@ python3 -B examples/field/replay.py ../life-reset-replay
 
 ## 安装范围
 
-Skills CLI 1.11.0 在隔离的个人目录内安装本地副本，检查 Codex 与 Claude Code 的入口和文件。直接按远端仓库名安装曾在私有权限下认证失败，首页采用先克隆再安装的方式。[安装说明](install.md)
+下面三种结果分开记录。个人目录中的文件正确，只能证明安装成功。客户端列出技能后，是否自动选中它还取决于具体模型、上下文和权限。
 
-安装核验不覆盖两个宿主的全部对话行为。日历测试检查文件内容，未在个人设备上导入或测试通知。
+| 检查 | 本地结果 |
+| --- | --- |
+| [安装表](install.md#manual-install)中的 26 个目标 | 用 Skills CLI 1.11.0 逐个安装本地源码。每次换空的个人目录，核对路径、文件名和每个文件的内容。26 项全部通过，每项 26 个文件，含 6 个测试文件。国内版和国际版分别计数。 |
+| 原生客户端发现 | Kimi Code CLI 2.0.2 和 OpenCode 1.17.18 分别从项目的 `.agents/skills/` 和各自的 `.kimi-code/skills/`、`.opencode/skills/` 读到名称、说明和正确路径。每次只放一份。 |
+| [两种 ZIP](install.md#桌面端和网页) 与[单文件](../downloads/life-reset.md) | 在独立项目解压或将单文件另存为 `life-reset/SKILL.md`。Codex CLI 0.177.3 与 OpenCode 1.17.18 均从项目的 `.agents/skills/` 识别这三种安装结果。两个 ZIP 各 20 个文件，均能从技能目录外启动 `scripts/reset.py --help`。 |
+| [免安装对话](chat.md) | GPT-6.2 Sol 按「简历改了四遍 → 又收藏教程 → 想自己写 → 今天只上线一次」模拟四轮。检查了不代写动机、六次观察和离屏指引。初测第三轮缺少具体落笔点，复测时能从上次收藏教程的动作落笔，给出后续观察点，且没有在用户授权后假称能保管原稿或主动催促。 |
+
+客户端发现测试禁用外网，使用隔离的个人目录。Kimi 读取本地工作区的技能列表，OpenCode 用 `opencode --pure debug skill`，Codex 用本地 app-server 的 `skills/list`。没有向这些客户端发送私人对话或调用收费模型。
+
+桌面端和云端的导入方式依据[各产品官方文档](install.md#桌面端和网页)整理，未逐一登录上传、过审或测试模型自动触发。普通聊天只使用提示词。日历验证覆盖文件内容，未导入个人设备或实测通知。
+
+### 重跑分发检查
+
+在干净的仓库根目录执行。第一条只用 Python 标准库。后两条需要 Node.js 22.20 以上和 npm，首次安装 CLI 需要联网。用新的临时目录，测试不会安装到你常用的 Agent。
+
+```bash
+python3 -B tools/package_skill.py --check
+cli_dir="$(mktemp -d)" && npm install --prefix "$cli_dir" --ignore-scripts --no-audit --no-fund skills@1.11.0
+python3 -B tools/check_agents.py "$cli_dir/node_modules/skills/dist/cli.mjs"
+```
+
+[生成与一致性检查](../tools/package_skill.py)会比对下载文件与源码，并检查包内附件和离屏练习。[安装检查](../tools/check_agents.py)直接读取安装表中的目标和路径。两项均已加入 [GitHub Actions](../.github/workflows/test.yml)。客户端发现和对话演练为单独的本地验证。

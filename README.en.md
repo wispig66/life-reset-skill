@@ -82,23 +82,25 @@ Your private answers can stay on paper. “I did the morning exercise on my own.
 
 ## Get started
 
-Life Reset is a conversational skill for Codex and Claude Code. [Install it](docs/install.md#manual-install), then start a fresh chat with one thing you’ve wanted to change for a while. Chat needs no Python. The coach follows your language. Detailed guides, transcripts and export labels are in Chinese.
+**Try it in a private chat.** [Copy this prompt](docs/chat.md) into ChatGPT, Gemini, Kimi, DeepSeek or another chat app. Add a sentence about your situation. The prompt is in Chinese. The coach follows your language.
 
-**Codex**
+| If you use | Start here |
+| --- | --- |
+| Kimi Work, Baidu DuMate, TRAE SOLO | Import the [standalone Markdown file](downloads/life-reset.md). Rename it to `SKILL.md` for SOLO. |
+| Claude or Tencent WorkBuddy | Get the [folder ZIP](downloads/life-reset.zip). Upload the ZIP to Claude or the extracted folder to WorkBuddy. |
+| TraeWork or the Qianwen AI platform | Upload the [flat ZIP](downloads/life-reset-flat.zip) with `SKILL.md` at the root. |
+| Kimi Code, Qwen Code, CodeBuddy, TRAE, Qoder, Lingma, MiniMax Code | [CLI and manual install](docs/install.md#manual-install) |
+| OpenClaw, Hermes, Codex, Claude Code, Cursor, Gemini CLI, OpenCode and others | [CLI and manual install](docs/install.md#manual-install) |
+
+Open a new chat, select `life-reset` and give it a real example.
 
 ```text
-$life-reset Every year I want to start writing. I still haven’t finished my first piece. Walk me through the full exercise.
+Every year I want to start writing. I still haven’t finished my first piece. Use life-reset to walk me through the full exercise.
 ```
 
-**Claude Code**
+Use `$life-reset` in Codex or `/life-reset` in Claude Code. Chat needs no Python. File exports require the full skill and a host that can run the scripts. Detailed guides, transcripts and export labels are in Chinese.
 
-```text
-/life-reset I keep promising myself I’ll leave work earlier. I’m still the last one out. Help me figure out what happens.
-```
-
-A fresh reset covers the full day by default. Ask for a shorter exercise if you like. Already following a plan? Start with the last time it fell through.
-
-[Installation guide](docs/install.md#manual-install) · [Download ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip) · [FAQ](docs/faq.md) · [Privacy](docs/privacy.md)
+[Installation guide](docs/install.md) · [Test coverage](docs/verification.md#安装范围) · [FAQ](docs/faq.md) · [Privacy](docs/privacy.md)
 
 <details>
 <summary>Install from a terminal</summary>
@@ -107,7 +109,7 @@ With repository access and an authenticated GitHub CLI, run these commands from 
 
 ```bash
 gh repo clone wispig66/life-reset-skill
-npx skills add ./life-reset-skill/skills/life-reset -g
+npx skills@1.11.0 add ./life-reset-skill/skills/life-reset -g --copy
 ```
 
 </details>

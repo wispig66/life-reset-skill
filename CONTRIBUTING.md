@@ -17,3 +17,7 @@
 ## English
 
 A fictional exchange that shows what the coach missed makes a useful bug report. For code changes, include a small regression test and [local results](docs/verification.md). Keep personal conversations, journals, databases, calendars and credentials out of issues and patches. Update both READMEs when a change affects installation or user-facing behavior.
+
+## 分发文件
+
+技能源文件在 `skills/life-reset/`。修改后运行 `python3 tools/package_skill.py` 同步生成两个 ZIP、单文件和对话页，提交前用 `python3 tools/package_skill.py --check` 验证。新附件要加入脚本的文件清单。新增平台时，在[安装表](docs/install.md#manual-install)写明实际目录，按[验证记录](docs/verification.md#安装范围)复测。客户端能否发现技能，需要另外核实。

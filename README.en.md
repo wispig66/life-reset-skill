@@ -82,7 +82,24 @@ Your private answers can stay on paper. “I did the morning exercise on my own.
 
 ## Get started
 
-**Try it in a private chat.** [Copy this prompt](docs/chat.md) into ChatGPT, Gemini, Kimi, DeepSeek or another chat app. Add a sentence about your situation. The prompt is in Chinese. The coach follows your language.
+Life Reset brings Dan Koe’s one-day exercise into a conversation. [Install the skill](docs/install.md) and select `life-reset`, or [copy the chat prompt](docs/chat.md) into a private chat. Start with one thing you’ve wanted to change for a while.
+
+```text
+Every year I want to start writing. I still haven’t finished my first piece. Walk me through the full exercise.
+```
+
+Or start with a moment that keeps repeating.
+
+```text
+I keep promising myself I’ll leave work earlier. I’m still the last one out. Help me figure out what happens.
+```
+
+A fresh reset covers the full day by default. Ask for a shorter exercise if you like. Already following a plan? Start with the last time it fell through.
+
+[Installation guide](docs/install.md) · [FAQ](docs/faq.md) · [Privacy](docs/privacy.md)
+
+<details>
+<summary>Find your agent and download the right file</summary>
 
 | If you use | Start here |
 | --- | --- |
@@ -92,15 +109,11 @@ Your private answers can stay on paper. “I did the morning exercise on my own.
 | Kimi Code, Qwen Code, CodeBuddy, TRAE, Qoder, Lingma, MiniMax Code | [CLI and manual install](docs/install.md#manual-install) |
 | OpenClaw, Hermes, Codex, Claude Code, Cursor, Gemini CLI, OpenCode and others | [CLI and manual install](docs/install.md#manual-install) |
 
-Open a new chat, select `life-reset` and give it a real example.
+On GitHub, open the file and click **Download raw file**. Use `$life-reset` in Codex or `/life-reset` in Claude Code. Chat needs no Python. File exports require the full skill and a host that can run the scripts. The coach follows your language. Detailed guides, transcripts and export labels are in Chinese.
 
-```text
-Every year I want to start writing. I still haven’t finished my first piece. Use life-reset to walk me through the full exercise.
-```
+[Verified platforms and test coverage](docs/verification.md#安装范围)
 
-Use `$life-reset` in Codex or `/life-reset` in Claude Code. Chat needs no Python. File exports require the full skill and a host that can run the scripts. Detailed guides, transcripts and export labels are in Chinese.
-
-[Installation guide](docs/install.md) · [Test coverage](docs/verification.md#安装范围) · [FAQ](docs/faq.md) · [Privacy](docs/privacy.md)
+</details>
 
 <details>
 <summary>Install from a terminal</summary>

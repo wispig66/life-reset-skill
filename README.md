@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  中文 · <a href="README.en.md">English</a>　·　<a href="docs/worksheet.md">纸笔练习</a>　·　<a href="#开始使用">开始使用</a>
+  中文 · <a href="README.en.md">English</a>　·　<a href="docs/worksheet.md">纸笔练习</a>　·　<a href="#开始使用">安装</a>
 </p>
 
 ## 为什么有些愿望，你年年都要许一遍？
@@ -84,9 +84,24 @@ Dan Koe 在文章里特意提醒，别让 AI 替你回答这些问题。那句�
 
 ## 开始使用
 
-**想现在就试？** [复制这段话](docs/chat.md)，发到豆包、DeepSeek、元宝、千问、Kimi、ChatGPT 或 Gemini 的私人对话里。末尾可以加一句你自己的事。只用聊天就能跟着做完这一天。
+Life Reset 把 Dan Koe 的这套练习做成了一个能陪你对话的 AI 教练。你可以[安装技能](docs/install.md)，也可以直接用[免安装对话版](docs/chat.md)。打开新对话，说出那件你想改变很久的事。
 
-想把它留在常用的 Agent 里，按产品选一种安装方式。在 GitHub 上打开文件后，点右上角的下载按钮。
+```text
+我每年都想开始写作，到现在还没写完第一篇。陪我做一次完整的重启练习。
+```
+
+也可以从一件反复发生的小事聊起。
+
+```text
+我每天都说要早点下班，最后走的还是我。帮我看看怎么回事。
+```
+
+第一次默认按早晨、白天、晚上走完。想缩短可以直说。已经有计划，就从最近一次没做成的事聊起。
+
+[安装指南](docs/install.md) · [常见问题](docs/faq.md) · [隐私说明](docs/privacy.md)
+
+<details>
+<summary>按平台下载 · Kimi Work、WorkBuddy、TRAE、OpenClaw、Codex、Claude 等</summary>
 
 | 你用什么 | 怎么开始 |
 | --- | --- |
@@ -96,15 +111,11 @@ Dan Koe 在文章里特意提醒，别让 AI 替你回答这些问题。那句�
 | Kimi Code、Qwen Code、CodeBuddy、TRAE、Qoder、灵码、MiniMax Code | [查看安装命令和目录](docs/install.md#在终端安装) |
 | OpenClaw、Hermes、Codex、Claude Code、Cursor、Gemini CLI、OpenCode 等 | [查看安装命令和目录](docs/install.md#在终端安装) |
 
-装好后，打开新对话，选中 `life-reset`，从一件你想改变很久的事说起。
+在 GitHub 上打开文件后，点右上角的下载按钮。Codex 可以用 `$life-reset`，Claude Code 可以用 `/life-reset`。只聊天无需 Python。导出日历和表格需要完整技能与可运行脚本的环境。
 
-```text
-我每年都想开始写作，到现在还没写完第一篇。请用 life-reset 陪我做一次完整的练习。
-```
+[查看各平台的实测范围](docs/verification.md#安装范围)
 
-Codex 可以用 `$life-reset`，Claude Code 可以用 `/life-reset`。只聊天无需 Python。导出日历和表格需要完整技能与可运行脚本的环境。
-
-[各平台安装步骤](docs/install.md) · [哪些已经实测](docs/verification.md#安装范围) · [常见问题](docs/faq.md) · [隐私说明](docs/privacy.md)
+</details>
 
 <details>
 <summary>用终端安装</summary>

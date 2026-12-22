@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="README.en.md">English</a> · <a href="#安装"><b>安装</b></a> · <a href="#第一次使用">开始训练</a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
+  <a href="README.en.md">English</a> · <a href="#第一次使用"><b>开始训练</b></a> · <a href="#安装">安装</a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
 </p>
 
 ## 一日重启，想清楚下一步怎么走
@@ -25,65 +25,33 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 | 白天忙得停不下来，晚上又舍不得睡 | 弄清哪些事必须今晚做，哪些可以等到明天，给自己留一段没人打扰的时间。 |
 | 每次坚持几天就断了 | 回想最近一次没做成的经过，看看缺的是时间、方法，还是反馈。[看复盘](examples/return.md) |
 
-**装好后，直接说**　「请用 life-reset 陪我做一次完整的一日重启。最近每天都很忙，但说不清在忙什么。」
-
-## 安装
-
-**在网页或桌面端使用**　按下表选一种。打开文件后点右上角的 **Download raw file**。私有仓库需先登录有访问权限的 GitHub 账号。
-
-| 产品 | 怎么安装和启动 |
-| --- | --- |
-| **Kimi Work** | 桌面端「技能」里上传[技能包](downloads/life-reset.zip)。输入 `/`，选 `life-reset`。 |
-| **WorkBuddy** | 「技能 → 添加技能 → 上传技能」，选[技能包](downloads/life-reset.zip)。若要求文件夹，解压后选 `life-reset`。在「已安装」中启用。 |
-| **百度搭子** | DuMate 个人版「技能 → 安装技能 → 安装」，上传[技能包](downloads/life-reset.zip)，打开技能开关。 |
-| **TraeWork** | 「插件市场 → 技能 → 上传技能」，选[根目录 ZIP](downloads/life-reset-flat.zip)，不解压。输入 `/`，选 `life-reset`。 |
-| **TRAE SOLO** | 下载[单文件技能](downloads/life-reset.md)，改名为 `SKILL.md`，在「设置 → 规则和技能 → 技能 → 创建」导入。 |
-| **千问 AI 平台** | 在业务空间创建自定义技能，上传[根目录 ZIP](downloads/life-reset-flat.zip)，挂载到智能体，再打开该智能体。 |
-| **Claude** | 在 Plugins → Add → Upload plugin 上传[技能包](downloads/life-reset.zip)，不解压。在技能列表中启用。 |
-| **ChatGPT** | 有权限的工作区在 Plugins → Skills → Add → Upload from your computer 上传[技能包](downloads/life-reset.zip)。如要求首层包含 `SKILL.md`，选[根目录 ZIP](downloads/life-reset-flat.zip)。扫描通过后，输入 `@` 选 `life-reset`。 |
-
-**在终端或编辑器使用**　[下载技能包](downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
-
-| Agent | 手动安装目录和首次调用 |
-| --- | --- |
-| **Codex** | 放到 `~/.agents/skills/`，在 CLI 或 IDE 里输入 `$life-reset`。 |
-| **Claude Code** | 放到 `~/.claude/skills/`，输入 `/life-reset`。 |
-| **Kimi Code CLI** | 放到 `~/.agents/skills/`，输入 `/skill:life-reset`。 |
-| **Qwen Code** | 放到 `~/.qwen/skills/`，输入 `/life-reset`。 |
-| **OpenClaw** | 在运行 Agent 的机器上，放到 `~/.openclaw/skills/`，输入 `/skill life-reset`。 |
-| **TRAE** | 国内版放到 `~/.trae-cn/skills/`，国际版放到 `~/.trae/skills/`。在对话中说「请用 life-reset 帮我梳理目标」。 |
-| **CodeBuddy** | 放到 `~/.codebuddy/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
-| **Cursor、OpenCode、Gemini CLI** | 放到 `~/.agents/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
-
-### 用命令安装
-
-需要 Node.js 22.20 以上、npx 和已登录的 GitHub CLI。在空目录运行，按提示选择你的 Agent。已经克隆过仓库，直接在仓库根目录运行最后一行。
-
-```bash
-gh repo clone wispig66/life-reset-skill
-cd life-reset-skill
-npx skills@1.11.0 add ./skills/life-reset -g --copy
-```
-
-检查 Codex 中的文件路径是否为 `~/.agents/skills/life-reset/SKILL.md`。其他客户端同样只保留一层技能目录。启用后重新打开客户端。
-
-[全部 26 个安装目标](docs/install.md#manual-install) · [官方说明与排错](docs/install.md) · [实测范围](docs/verification.md#安装范围)
-
 ## 第一次使用
 
-新开一个私人对话，在技能列表里选 `life-reset`。可以直接发下面这句，暂时没有目标也能开始。
+还没装？先在[安装指南](#安装)里找到你用的 Agent。装好后，新开一个私人对话，选中 `life-reset`。即使还没有明确目标，也可以直接发这句。
 
 ```text
 请用 life-reset 陪我做一次完整的一日重启。最近每天都很忙，但说不清在忙什么。
 ```
 
-如果有一件事放不下，就从那件事说起。比如在 Codex 里输入下面这句。
+**开头几分钟，讲一件最近发生的事就够了。**
+
+> **Life Reset**　昨天你原本想做什么，结果一忙就没顾上？
+>
+> **你**　想陪我爸吃饭。菜都端上来了，工作群一响，我就又去开电脑了。
+>
+> **Life Reset**　还记得那条消息是怎么说的吗？
+>
+> **你**　同事说「明早开会前给我就行」。我当时就回了句「马上」。
+>
+> **Life Reset**　同事说的是「明早」，你给自己定的是「马上」。今天再碰到这种消息，先别急着回。看看对方要的时间，和你打算答应的时间，差了多久。
+
+如果已经有件事放不下，直接从它说起。比如在 Codex 里输入下面这句，就能开始文中的[求职练习](#一日重启怎么做)。
 
 ```text
 $life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续找运营岗，还是转行？
 ```
 
-**开头几分钟**，你只需要讲一件最近发生的事。教练会接着你的话往下聊。想法可以自己写、口述或留在心里。不用上交日记，也不用整天开着聊天窗口。
+想法可以写在纸上、说出来或留在心里。你不用交出日记，也不用整天开着聊天窗口。
 
 | 什么时候回来 | 可以这样接着说 |
 | --- | --- |
@@ -147,6 +115,50 @@ $life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续�
 支持 Python 的完整版还可以在你确认后生成[行动清单](examples/restart/day.md)、[日历](examples/restart/day.ics)、[CSV](examples/restart/day.csv) 或 [Excel](examples/restart/day.xlsx)。这些是模拟样本。单文件版只在对话中整理计划。日历需自行导入并检查通知。
 
 **隐私**　核心反思由你自己完成。默认在对话中带练，聊天记录由宿主管理。可选的本地档案为明文，保留修订历史。[隐私说明](docs/privacy.md) · [常见问题](docs/faq.md)
+
+## 安装
+
+**在网页或桌面端使用**　按下表选一种。打开文件后点右上角的 **Download raw file**。私有仓库需先登录有访问权限的 GitHub 账号。
+
+| 产品 | 怎么安装和启动 |
+| --- | --- |
+| **Kimi Work** | 桌面端「技能」里上传[技能包](downloads/life-reset.zip)。输入 `/`，选 `life-reset`。 |
+| **WorkBuddy** | 「技能 → 添加技能 → 上传技能」，选[技能包](downloads/life-reset.zip)。若要求文件夹，解压后选 `life-reset`。在「已安装」中启用。 |
+| **百度搭子** | DuMate 个人版「技能 → 安装技能 → 安装」，上传[技能包](downloads/life-reset.zip)，打开技能开关。 |
+| **TraeWork** | 「插件市场 → 技能 → 上传技能」，选[根目录 ZIP](downloads/life-reset-flat.zip)，不解压。输入 `/`，选 `life-reset`。 |
+| **TRAE SOLO** | 下载[单文件技能](downloads/life-reset.md)，改名为 `SKILL.md`，在「设置 → 规则和技能 → 技能 → 创建」导入。 |
+| **千问 AI 平台** | 在业务空间创建自定义技能，上传[根目录 ZIP](downloads/life-reset-flat.zip)，挂载到智能体，再打开该智能体。 |
+| **Claude** | 在 Plugins → Add → Upload plugin 上传[技能包](downloads/life-reset.zip)，不解压。在技能列表中启用。 |
+| **ChatGPT** | 有权限的工作区在 Plugins → Skills → Add → Upload from your computer 上传[技能包](downloads/life-reset.zip)。如要求首层包含 `SKILL.md`，选[根目录 ZIP](downloads/life-reset-flat.zip)。扫描通过后，输入 `@` 选 `life-reset`。 |
+
+**在终端或编辑器使用**　[下载技能包](downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
+
+| Agent | 手动安装目录和首次调用 |
+| --- | --- |
+| **Codex** | 放到 `~/.agents/skills/`，在 CLI 或 IDE 里输入 `$life-reset`。 |
+| **Claude Code** | 放到 `~/.claude/skills/`，输入 `/life-reset`。 |
+| **Kimi Code CLI** | 放到 `~/.agents/skills/`，输入 `/skill:life-reset`。 |
+| **Qwen Code** | 放到 `~/.qwen/skills/`，输入 `/life-reset`。 |
+| **OpenClaw** | 在运行 Agent 的机器上，放到 `~/.openclaw/skills/`，输入 `/skill life-reset`。 |
+| **TRAE** | 国内版放到 `~/.trae-cn/skills/`，国际版放到 `~/.trae/skills/`。在对话中说「请用 life-reset 帮我梳理目标」。 |
+| **CodeBuddy** | 放到 `~/.codebuddy/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
+| **Cursor、OpenCode、Gemini CLI** | 放到 `~/.agents/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
+
+### 用命令安装
+
+需要 Node.js 22.20 以上、npx 和已登录的 GitHub CLI。在空目录运行，按提示选择你的 Agent。已经克隆过仓库，直接在仓库根目录运行最后一行。
+
+```bash
+gh repo clone wispig66/life-reset-skill
+cd life-reset-skill
+npx skills@1.11.0 add ./skills/life-reset -g --copy
+```
+
+检查 Codex 中的文件路径是否为 `~/.agents/skills/life-reset/SKILL.md`。其他客户端同样只保留一层技能目录。启用后重新打开客户端。
+
+[全部 26 个安装目标](docs/install.md#manual-install) · [官方说明与排错](docs/install.md) · [实测范围](docs/verification.md#安装范围)
+
+装好后，[复制第一句话，开始一日重启](#第一次使用)。
 
 ---
 

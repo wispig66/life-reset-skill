@@ -1,4 +1,4 @@
 interface:
   display_name: "人生重启训练 · Life Reset"
   short_description: "花一天重新认识自己，用接下来的日子成为你想成为的人。"
-  default_prompt: "用 $life-reset 陪我做一次完整的人生重启训练，从最近一次让我想改变的事开始。"
+  default_prompt: "请用 $life-reset 一步一步陪我做一次完整的一日重启。先告诉我现在该怎么开始。"

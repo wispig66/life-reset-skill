@@ -6,228 +6,150 @@
 </p>
 
 <p align="center">
-  <a href="README.md">中文</a> · English　｜　<a href="docs/chat.md"><b>Try it in chat</b></a> · <a href="#get-started">How to start</a> · <a href="#should-i-change-careers">Case study</a> · <a href="docs/install.md#manual-install">Install</a>
+  <a href="README.md">中文</a> · <a href="#installation"><b>Install</b></a> · <a href="#first-session">Start</a> · <a href="#the-one-day-reset">The day</a> · <a href="#your-one-page-plan">Sample plan</a>
 </p>
 
-**Life Reset turns Dan Koe’s one-day exercise into a conversation with an AI coach.** Bring a decision you keep putting off or a habit you want to change. Work out what keeps happening, leave with a one-page plan and come back to adjust it when life gets in the way.
+## Take a day to decide what you want your days to look like
 
-> I got laid off two months ago. Six years in e-commerce, over forty applications, two interviews, then silence. I wake up and scroll through job listings. Should I keep applying for operations roles or switch careers?
+**If nothing changes for five years, what will you be doing at 10 pm on an ordinary Tuesday?**
 
-In [this simulated conversation](examples/restart/session.md), a former manager read two listings with the same “specialist” title. One was a clear no. The other was worth a call. [See the next day’s checklist](examples/restart/day.md).
+In [*How to fix your entire life in 1 day*](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1), Dan Koe asks you to imagine that Tuesday in detail. It's easy to name a result you want. Would you be happy to keep living the way it takes to get there?
 
-**Try it now.** [Open the chat edition](docs/chat.md). Copy the **whole block** using the icon at the top right. Send it in a new private chat, then describe your situation in English. The example question alone won’t load the coach.
+Say you want a job that lets you eat dinner with your family. You see a familiar manager title and hit Apply even though the role requires you to be on call every evening. What felt too important to give up in that moment?
 
-## Why do we make the same resolution every year?
+**Life Reset is an AI coaching skill for a one-day reset.** Start with a choice you made recently. Watch what happens as you go about your day. By evening you can turn what you learned into a [one-page plan](#your-one-page-plan) for the year, a project for the month and a time to start tomorrow.
 
-In [*How to fix your entire life in 1 day*](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1), Dan Koe describes someone trying to lose weight who can’t wait to hit their target so they can finally go back to enjoying life. But what happens when they return to the habits that got them here?
-
-It’s a useful question to ask before choosing a goal.
-
-**If I already had the result I wanted, would I still want to live the kind of life that sustains it?**
-
-### You can want two things that pull you in opposite directions
-
-Part of what makes old habits hard to change is that they can pay off today.
-
-Say you want to write an essay. It’s Tuesday night and you finally have an hour. You open a draft, write two paragraphs, delete them and look up how other writers open an essay. By bedtime you’ve bookmarked three more tutorials.
-
-The evening is gone and the draft is still unfinished. But suppose you also want to avoid the moment when someone else gets to judge your writing. Another tutorial buys you a little more time.
-
-If going back to research brings a little relief each time, you’re more likely to do it again. Eventually you might conclude, “I’m the sort of person who needs to be fully prepared before I write.” Next Tuesday, another tutorial feels like the obvious choice.
-
-This is what Koe means by identity. **What you repeatedly do shapes who you believe you are. That belief helps decide what you do next.**
-
-Of course, you might simply be tired. Here’s a question adapted from the essay that can help you tell the difference.
-
-> If someone watched a silent film of your last two hours, what would they guess you were trying to achieve?
-
-Suppose the words come easily in private, but you reach for a tutorial the moment you imagine someone reading them. You could try sending those two paragraphs to a friend and asking where you lost them.
-
-“I want to write a great essay” tells you what you hope to produce. “I want to be someone who lets a reader see a rough draft” gives you a different choice next Tuesday night.
-
-## What can change in a day?
-
-Koe sets aside one day to see what you keep repeating, where it’s taking you and who you want to become. The days after that give you a chance to test your answer.
-
-![Write privately, pause six times, choose tomorrow’s actions and adjust after seeing the results.](assets/day-en.svg)
-
-**Morning. Write two ordinary Tuesdays.** Start with 15–30 minutes. If nothing changes, where will you be at 10 pm five years from now? Who’s there? What are you still working on? On a fresh page, write the Tuesday you’d like to be living in three years. Look for the moment you most want to change.
-
-**During the day. Catch the habit as it happens.** Set six reminders. When one goes off, take a few seconds to look back at what you were doing. When your hand reaches for another tutorial, what happened in the draft just before you closed it?
-
-**Evening. Put the life you want on tomorrow’s calendar.** Check your morning hunch against what happened. Koe borrows a structure from games to connect the stakes, the challenge and the rules.
-
-| Decision | One writer’s example |
+| When you feel stuck | What you can work out together |
 | --- | --- |
-| The future I want to avoid | Five years from now I’m still getting ready to write my first essay. |
-| A day I’d like to live | On Tuesday evening I’m talking through a draft with a reader. |
-| A sign of change in a year | Twelve essays, each revised after someone read it. |
-| This month’s challenge | Finish the first essay, find one reader and revise it once. |
-| Two moves tomorrow | Spend 15 minutes writing two paragraphs before work. At lunch, take five minutes to send them to a friend and ask what was unclear. |
-| A boundary | No trading sleep for a deadline. |
+| Forty applications since a layoff. Time to switch careers? | Find the parts of your last job you want to keep. Use them to pick a role worth asking about tomorrow. [See the example](#the-one-day-reset) |
+| You work all day and keep putting off bedtime. | Separate messages that need an answer tonight from those that can wait. Protect some uninterrupted time. |
+| You keep giving up after a few days. | Revisit the last missed opportunity. Check whether you had the time, the skills and a way to get feedback. [See a review](examples/return.md) |
 
-[Original post](https://x.com/thedankoe/status/2010751592346030461) · [More on the method](docs/methodology.md) · [Paper worksheet](docs/worksheet.md)
+**After installing**, try “Use life-reset to walk me through a full one-day reset. I’m busy every day but I couldn’t tell you where the time goes.”
 
-## Should I change careers?
+## Installation
 
-The applicant at the top of this page spent six years selling women’s clothing online. At 11 pm the boss would still be asking how to make up the day’s sales shortfall. But one part of that job was hard to give up.
+**Desktop and web**　Pick one option. On GitHub, open the file and click **Download raw file**. Private repositories require an account with access.
 
-Over 200 return notes held a clue. Customers kept saying a garment was too small. Support told them to size up. One customer pointed out that the bigger size hung off her shoulders. The problem was the **cuff**. The team changed the sizing advice.
-
-Why keep applying for jobs focused on hitting sales targets when solving problems like this was the part worth keeping?
-
-These excerpts are translated from [14 turns in Chinese](examples/restart/session.md). GPT-6.2 Sol ran with Life Reset loaded. The applicant, elapsed time and hiring events were simulated.
-
-### Morning
-
-> **Life Reset**　Judging only by that click, what were you hoping to get?
->
-> **Applicant**　I think I was trying to make up the numbers. Then I could tell my family I’d applied for five jobs. Dad found me a customer experience role last week. I dismissed it before I’d even finished reading. I used to be a manager. I’d be embarrassed telling former colleagues I was going into after-sales support.
-
-The applicant did the writing privately and shared just a few lines.
-
-> Five years from now, it’s Tuesday. Dad’s telling the relatives at dinner that I’ve been promoted again. I’m out on the balcony getting yelled at by my boss. Three years from now, I’d like to sit down and finish my fish in peace.
-
-### 11 am, about to swipe past a listing
-
-> **Applicant**　The title says “Customer Experience Specialist.” All I saw was “specialist.” I haven’t read the rest yet.
->
-> **Life Reset**　If you didn’t have to prove you’d been a manager, what would you do with this listing?
-
-Two jobs had the same title. One meant answering support tickets most of the day and working nights. The other involved analysing returns and helping the product team change designs. That one was worth a call.
-
-> I call it “protecting the business card.” It explains why I skipped some jobs. It doesn’t explain why I didn’t hear back on all those applications.
-
-### What came out of the conversation?
-
-With three months of living expenses left, the applicant kept applying for suitable operations roles while exploring customer experience. The [one-page plan and message for a recruiter](examples/restart/session.md#第-9-轮) made room for one firm boundary. No regular night shifts.
-
-| Time | Next step | That evening |
-| --- | --- | --- |
-| 9 am | Read three listings and note daily responsibilities | Done |
-| 10:30 am | Ask about duties, performance measures and night shifts | Sent, awaiting a reply |
-| 2 pm | Write one page about the cuff problem | Three lines drafted. No data on subsequent return rates. |
-
-The coach suggested naming the missing data and describing the analysis and changes the team could verify. The applicant finished the draft the following day.
-
-[Checklist](examples/restart/day.md) · [Three calendar reminders](examples/restart/day.ics) · [Check-in CSV](examples/restart/day.csv) · [Excel](examples/restart/day.xlsx)
-
-The full skill’s scripts generated these samples separately from the simulated task data. They use a fixed date, Chinese labels and neutral reminder titles. Generate your own dates and check notifications after importing.
-
-### A week later
-
-The finished draft sat unsent for three days. The applicant dreaded explaining the job search to a former colleague. The coach suggested asking for one piece of feedback on the analysis.
-
-> He didn’t ask if I’d found a job. He asked, “Out of those 200-plus returns, how did you know it was the cuff and not the whole garment?”
-
-That exposed a missing step in the draft. The applicant had checked customer conversations with the support team.
-
-**A month in, still no offer.** One interview revealed three night shifts a week. Another company invited the applicant back for a second interview. The coach suggested three applications a day. The applicant pushed back.
-
-> I can’t find three good ones a day. I don’t want to go back to applying for sales targets just to hit a quota. Let’s change one thing.
-
-The revised plan was to move one promising lead forward each day. A follow-up or a question about working hours would count. Review the replies in a week. [Read the exchange](examples/restart/session.md#第-13-轮).
-
-## Get started
-
-### Use a private chat
-
-1. [Open the chat edition](docs/chat.md). Use the copy icon in the upper right of the gray block to copy all the instructions.
-2. Start a private chat in ChatGPT, Gemini, DeepSeek, Kimi, Doubao, Yuanbao or Qianwen. Paste and send the instructions.
-3. Answer the first question in your language. The instructions are in Chinese and ask the coach to follow your language. You can also add your own situation to the end of the first message.
-
-| If you’re dealing with… | Try saying… |
+| Agent | Install and start |
 | --- | --- |
-| A layoff | I’ve been out of work for two months. I keep applying and I’m less sure what I want every day. |
-| Too many goals | I have an hour after work. I want to learn English, run and start a side project. Where do I start? |
-| A habit that keeps coming back | I went to bed at eleven and scrolled until two again. |
-| A plan that fell through | I missed three lunchtime piano sessions. Help me work out what to change. |
+| **Claude** | Plugins → Add → Upload plugin. Upload the [folder ZIP](downloads/life-reset.zip) intact. Enable the skill and ask for `life-reset` by name. |
+| **ChatGPT with Skills enabled** | Plugins → Skills → Add → Upload from your computer. Use the [folder ZIP](downloads/life-reset.zip) or the [flat ZIP](downloads/life-reset-flat.zip) if the uploader requires `SKILL.md` at the root. After the scan, type `@` and select `life-reset`. |
+| **Kimi Work desktop** | Upload the [folder ZIP](downloads/life-reset.zip) in Skills. Type `/` and select `life-reset`. |
+| **Tencent WorkBuddy** | Skills → Add skill → Upload skill. Choose the [folder ZIP](downloads/life-reset.zip). If prompted for a folder, extract it and choose `life-reset`. Enable it under Installed and ask for it by name. |
+| **Baidu DuMate Personal** | Skills → Install skill → Install. Upload the [folder ZIP](downloads/life-reset.zip). Enable it and ask for it by name. |
+| **TraeWork** | Plugin marketplace → Skills → Upload skill. Upload the [flat ZIP](downloads/life-reset-flat.zip) intact. Type `/` and select `life-reset`. |
+| **TRAE SOLO** | Rename the [single-file skill](downloads/life-reset.md) to `SKILL.md`. Import it under Settings → Rules & Skills → Skills → Create. Ask for `life-reset` by name. |
+| **Qianwen AI Platform** | Create a custom skill in your workspace, upload the [flat ZIP](downloads/life-reset-flat.zip) and attach it to your agent. Open that agent and ask for `life-reset` by name. |
 
-### Do I need to stay online all day?
+**Terminals and editors**　Extract the [folder ZIP](downloads/life-reset.zip) and copy the whole `life-reset` folder to the appropriate directory. Or [install from a terminal](#command-line-install).
 
-No. A fresh reset follows the full day by default. Write privately for 15 to 30 minutes, set six reminders to notice choices as they happen, then return in the evening. Ask explicitly for a shorter exercise if you prefer. An unresolved question can become a small experiment.
-
-- **Keep your notes private.** “I did the morning exercise on paper. Let’s move on.” You decide what matters and who you want to become.
-- **Starting a new chat?** Load the skill or paste the instructions again. Bring one sentence about where you stopped. “The draft is done, but I still haven’t sent it after three days.”
-- **Stop at any point.** The skill creates no separate record by default. Your provider may retain chats. Optional local records are plain text with revision history. [Privacy](docs/privacy.md) · [FAQ](docs/faq.md) · [Paper worksheet](docs/worksheet.md)
-
-### Install in an agent
-
-[Find your platform](docs/install.md#manual-install), install and select `life-reset` in a new chat. Try `$life-reset` in Codex or `/life-reset` in Claude Code, followed by your situation.
-
-**Chat and single-file editions** support the exercise, a written plan and reviews. Set your own reminders. **The full package** can also export calendars and spreadsheets or keep local records with permission on hosts that run Python.
-
-<details>
-<summary>Find your agent and download the right file</summary>
-
-| If you use | Start here |
+| Agent | Manual installation and first message |
 | --- | --- |
-| Kimi Work, Baidu DuMate, TRAE SOLO | Import the [standalone Markdown file](downloads/life-reset.md). Rename it to `SKILL.md` for SOLO. |
-| Claude or Tencent WorkBuddy | Get the [folder ZIP](downloads/life-reset.zip). Upload the ZIP to Claude or the extracted folder to WorkBuddy. |
-| TraeWork or the Qianwen AI platform | Upload the [flat ZIP](downloads/life-reset-flat.zip) with `SKILL.md` at the root. |
-| Kimi Code, Qwen Code, CodeBuddy, TRAE, Qoder, Lingma, MiniMax Code | [CLI and manual install](docs/install.md#manual-install) |
-| OpenClaw, Hermes, Codex, Claude Code, Cursor, Gemini CLI, OpenCode and others | [CLI and manual install](docs/install.md#manual-install) |
+| **Codex CLI / IDE** | Copy to `~/.agents/skills/`. Start with `$life-reset`. |
+| **Claude Code** | Copy to `~/.claude/skills/`. Start with `/life-reset`. |
+| **Kimi Code CLI** | Copy to `~/.agents/skills/`. Start with `/skill:life-reset`. |
+| **Qwen Code** | Copy to `~/.qwen/skills/`. Start with `/life-reset`. |
+| **OpenClaw** | Copy to `~/.openclaw/skills/`. Start with `/skill life-reset`. |
+| **TRAE China / global** | Copy to `~/.trae-cn/skills/` / `~/.trae/skills/`. Ask for `life-reset` by name. |
+| **Tencent CodeBuddy** | Copy to `~/.codebuddy/skills/`. Ask for `life-reset` by name. |
+| **Cursor, OpenCode, Gemini CLI** | Copy to `~/.agents/skills/`. Ask for `life-reset` by name. |
 
-On GitHub, open the file and click **Download raw file**. Use `$life-reset` in Codex or `/life-reset` in Claude Code. Chat needs no Python. File exports require the full skill and a host that can run the scripts. The coach follows your language. Detailed guides, transcripts and export labels are in Chinese.
+### Command line install
 
-[Verified platforms and test coverage](docs/verification.md#安装范围)
-
-</details>
-
-<details>
-<summary>Install from a terminal</summary>
-
-With repository access and an authenticated GitHub CLI, run these commands from a directory that doesn’t already contain a copy.
+With Node.js 22.20+, npx and an authenticated GitHub CLI, run these commands from an empty directory. Choose your agent and confirm the destination. Already cloned? Run just the last line from the repository root.
 
 ```bash
 gh repo clone wispig66/life-reset-skill
-npx skills@1.11.0 add ./life-reset-skill/skills/life-reset -g --copy
+cd life-reset-skill
+npx skills@1.11.0 add ./skills/life-reset -g --copy
 ```
 
-</details>
+For Codex, check that you have `~/.agents/skills/life-reset/SKILL.md` with no extra enclosing folder. Enable the skill and restart the client.
 
-## What if I just ask the model?
+[All 26 installation targets](docs/install.md#manual-install) · [Official sources and troubleshooting](docs/install.md) · [Test coverage](docs/verification.md#安装范围)
 
-Two independent GPT-6.2 Sol conversations received the same three user messages in the same order.
+## First session
 
-| User message | Direct answer | With Life Reset |
-| --- | --- | --- |
-| Should I change careers? | Keep applying and explore alternatives for two to three weeks. | What had you been putting up with before the layoff? |
-| The story of the cuffs | Four searchable job titles and a question about analysis versus implementation. | Which part of solving that problem gave you energy? |
-| I still apply for jobs with a sales target I dread. | Four sentence starters to identify work preferences. | Look at the click itself. What did you hope to get? |
+Open a private chat, select `life-reset` and send this, even if you don’t have a goal yet.
 
-For job titles, the direct answer was useful by turn two. The coach explored why the applicant kept passing over some options. This single run illustrates a difference in approach. It cannot tell us which approach gets more people hired.
+```text
+Use life-reset to walk me through a full one-day reset. I’m busy every day but I couldn’t tell you where the time goes.
+```
 
-[Both transcripts and test conditions](examples/restart/compare.md) · [First reply in the chat edition](examples/restart/compare.md#免安装版第一次会说什么)
+If one thing is on your mind, start there. In Codex, try this.
 
-<details>
-<summary>See a checklist, a night shift calendar and a weekly review</summary>
+```text
+$life-reset I was laid off two months ago. I check job listings every morning. Should I stay in e-commerce or switch careers?
+```
 
-![Three sample exports cover Tuesday’s actions, eight reminders across midnight and five workdays.](assets/outputs.svg)
+**In the first few minutes**, talk through one thing that happened recently. Write, speak or think privately. You can leave the chat closed for most of the day.
 
-These files were generated using fictional data. The skill creates no separate archive by default. Your chat provider’s retention rules apply. Optional local records are unencrypted and retain revisions.
+| When you return | What you might say |
+| --- | --- |
+| After the morning exercise | “I’m keeping my notes private. I have meetings this afternoon. Help me time the reminders.” |
+| In the moment | “I nearly dismissed a job without reading the description.” |
+| At bedtime | “Something happened that changed my mind. Help me plan tomorrow around it.” |
 
-- [Action plan](examples/plan.md) with time slots, a finish line and a smaller step for busy days.
-- [Night shift](docs/calendar.md) from 4 pm to 7 am the next morning. Import the [ICS file](examples/field/night.ics) separately and check notifications on your device.
-- [Weekly review](docs/tracking.md) that distinguishes missed, excused and unknown entries. [CSV](examples/field/week.csv) · [XLSX](examples/field/week.xlsx)
+The full day is the default. Pause and pick up where you left off, or explicitly ask to try just one step.
 
-</details>
+## The one-day reset
 
-<details>
-<summary>More examples and developer resources</summary>
+![Morning reflection, six pauses, an evening plan and follow-up](assets/day-en.svg)
 
-[Three missed piano sessions](examples/return.md) · [Two conversations with the same fictional inputs](examples/dialogue.md) · [One-page job search plan](examples/session.md#一页计划) · [Three weeks later](examples/session.md#第三周--三次没做)
+This example is adapted from a [simulated job search](examples/restart/session.md). The person and outcomes are fictional. The full transcripts and detailed guides are in Chinese.
 
-[Skill](skills/life-reset/SKILL.md) · [Protocol](skills/life-reset/playbook/local.md) · [Tests and reproduction](docs/verification.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+### Morning · Where do your actions and intentions diverge?
 
-<p align="center">
-  <a href="skills/life-reset/SKILL.md"><img src="assets/skill.svg" alt="Agent Skills · SKILL.md"></a>
-  <a href="https://github.com/wispig66/life-reset-skill/actions/workflows/test.yml"><img src="assets/tests.svg" alt="CI · GitHub Actions"></a>
-  <a href="LICENSE"><img src="assets/license.svg" alt="MIT License"></a>
-</p>
+Set aside 15–30 minutes to start. Imagine the Tuesday you’re headed for in five years and the Tuesday you’d love to live in three. Look for a moment when the two play out differently.
 
-</details>
+After six years in e-commerce, a job seeker had two interviews to show for over forty applications. They hated explaining missed sales targets at 11 pm, but enjoyed tracing hundreds of returns to a tight shirt cuff.
+
+> **Life Reset**　Explaining missed sales targets at 11 pm and figuring out why a shirt kept coming back were both parts of e-commerce. You felt very differently about them.
+
+Maybe leaving the industry wasn’t the only option. The harder part was admitting how much the manager title still mattered.
+
+### Daytime · Catch a familiar decision as it happens
+
+Set six reminders around your day. Read just one prompt each time. Save three more thoughts for natural breaks. Wait for a safe moment if you’re driving, caring for someone or on duty.
+
+> **Job seeker**　I almost swiped past the job my dad sent. I saw “associate” and didn’t read any further.
+>
+> **Life Reset**　If you didn’t have to prove you used to manage a team, what would you do with this listing?
+
+One customer experience role meant answering tickets and working nights. Another involved analysing returns with the product team and improving the clothes. The job seeker had nearly ruled out a favourite part of the work on the strength of a title.
+
+### Evening · Check your morning hunch
+
+The job seeker called the habit “protecting my title.” That could explain which roles got overlooked. The low response rate on previous applications still needed separate investigation.
+
+## Your one-page plan
+
+Here’s what the job seeker [chose that evening](examples/restart/session.md#第-9-轮).
+
+| Decision | Plan |
+| --- | --- |
+| Leave behind | Sitting down for dinner and waiting for an angry message from my boss. |
+| Move towards | Make a living solving customer problems and enjoy dinner with Dad. |
+| One year | Eat with Dad at least four evenings a week for four consecutive weeks. Help resolve a real customer problem at work. |
+| One month | Write up the cuff analysis, ask a peer to read it, revise and apply to two roles. Keep suitable e-commerce jobs in the mix. |
+| Tomorrow | 09:00 Read three job descriptions. 10:30 Ask about performance measures and night shifts. 14:00 Draft the case study. |
+| Boundary | No recurring night shifts. |
+
+The next day the message went out, but the draft stalled after three lines. The job seeker had no return figures after the change. The coach suggested documenting the analysis and marking the outcome as unknown. A month later there was still no offer. The job seeker had declined to pursue a role with three night shifts a week and reached a second interview for another role.
+
+[Read all 14 turns](examples/restart/session.md) · [Compare with a general AI chat](examples/restart/compare.md) · [Message to the recruiter](examples/restart/session.md#发给招聘方的话)
+
+## What if the plan falls apart?
+
+Bring back what you meant to do and what happened. Change one condition, then check again. In this [practice example](examples/return.md), three missed lunchtime piano sessions coincided with three days of school duty. The next experiment was to try the free music room at 4 pm and review after a week.
+
+With Python and your confirmation, the full skill can produce a [checklist](examples/restart/day.md), [calendar](examples/restart/day.ics), [CSV](examples/restart/day.csv) or [Excel workbook](examples/restart/day.xlsx). These samples use fictional data. Import your own calendar and verify notifications. The single-file edition works in chat only.
+
+**Privacy**　Keep your reflections private. The host controls chat retention. Optional local records use plain text and retain previous revisions. [Privacy](docs/privacy.md) · [FAQ](docs/faq.md)
 
 ---
 
-Life Reset is an independent project inspired by Dan Koe’s essay. [MIT License](LICENSE).
+Independent project inspired by [Dan Koe’s article](https://x.com/thedankoe/status/2010751592346030461). [Method](docs/methodology.md) · [Worksheet](docs/worksheet.md) · [Weekly review](docs/tracking.md)
+
+[Skill source](skills/life-reset/SKILL.md) · [Verification](docs/verification.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)

@@ -15,7 +15,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / "skills" / "life-reset"
 sys.path.insert(0, str(ROOT / "scripts"))
 from reset import run
 
@@ -457,7 +457,7 @@ class System(unittest.TestCase):
         self.assertIn("name: life-reset", front.splitlines())
         self.assertIn("人生重启训练", front)
         self.assertLessEqual(len(front.split("description: ")[1]), 1024)
-        for f in [ROOT / "SKILL.md", *(ROOT / "playbook").glob("*.md")]:
+        for f in [ROOT / "SKILL.md", *(ROOT / "references").glob("*.md")]:
             for dest in re.findall(
                 r"\]\((?!https?://)([^)]+)\)", f.read_text(encoding="utf8")
             ):

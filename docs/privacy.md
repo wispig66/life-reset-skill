@@ -26,4 +26,4 @@
 
 说「先停在这里」就能暂停。撤回许可后，技能停止后续操作。已经生成的文件、已经导入的提醒和聊天历史仍可能保留。需要取消或删除具体项目时，再确认范围。只有实际核实过，才会说某条提醒已关闭。能否在设备上响铃也要另外验证。
 
-[日历操作](calendar.md) · [行动记录](tracking.md) · [工具授权细节](../skills/life-reset/playbook/bridge.md)
+[日历操作](calendar.md) · [行动记录](tracking.md) · [工具授权细节](../skills/life-reset/references/bridge.md)

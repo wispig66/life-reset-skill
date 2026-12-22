@@ -7,7 +7,9 @@ import unittest
 from datetime import timedelta
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(
+    0, str(Path(__file__).resolve().parents[1] / "skills" / "life-reset" / "scripts")
+)
 from agenda import _fold, _text, build_ics
 from core import check_plan
 
@@ -58,7 +60,13 @@ def values(raw, name):
 
 class Agenda(unittest.TestCase):
     def test_docs_and_standalone(self):
-        doc = Path(__file__).resolve().parents[1] / "playbook" / "calendar.md"
+        doc = (
+            Path(__file__).resolve().parents[1]
+            / "skills"
+            / "life-reset"
+            / "references"
+            / "calendar.md"
+        )
         example = json.loads(
             doc.read_text(encoding="utf8").split("```json\n")[1].split("```")[0]
         )

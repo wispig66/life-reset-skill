@@ -5,7 +5,9 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(
+    0, str(Path(__file__).resolve().parents[1] / "skills" / "life-reset" / "scripts")
+)
 from agenda import build_ics
 
 try:
@@ -197,7 +199,13 @@ class FullDay(unittest.TestCase):
         self.assertEqual(values(raw, "CLASS"), ["PRIVATE"] * 8)
 
     def test_documented_options(self):
-        doc = Path(__file__).resolve().parents[1] / "playbook" / "calendar.md"
+        doc = (
+            Path(__file__).resolve().parents[1]
+            / "skills"
+            / "life-reset"
+            / "references"
+            / "calendar.md"
+        )
         blocks = doc.read_text(encoding="utf-8").split("\n\n")
         example = json.loads(
             next(block for block in blocks if block.startswith("    {"))

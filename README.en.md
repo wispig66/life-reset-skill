@@ -25,14 +25,17 @@ Say you want a job that lets you eat dinner with your family. You see a familiar
 | You work all day and keep putting off bedtime. | Separate messages that need an answer tonight from those that can wait. Protect some uninterrupted time. |
 | You keep giving up after a few days. | Revisit the last missed opportunity. Check whether you had the time, the skills and a way to get feedback. [See a review](examples/return.md) |
 
-**Do I need a whole day off?** No. Set aside 15–30 minutes after waking. Go about your day with six brief pauses. Come back before bed to talk through what happened and make time for tomorrow’s first steps.
-
 ## First session
+
+**Do I need a whole day off?** No. Set aside 15–30 minutes after waking. Go about your day with six brief pauses. Come back before bed to talk through what happened and make time for tomorrow’s first steps.
 
 [Find your app and install Life Reset](#installation). Open a private chat, select `life-reset` and send this, even if you don’t have a goal yet.
 
 ```text
-Use life-reset for a full one-day reset. I’m always busy. Where does my time go?
+Use life-reset to guide me
+through a full one-day reset.
+I’m busy all day.
+Where does my time go?
 ```
 
 **Start with one moment from your day.** Here’s how the first few minutes might sound.
@@ -66,7 +69,9 @@ The full day is the default. Short on time? Ask to try just one step. If you swi
 Follow a [simulated job search](examples/restart/session.md) through one day. The person and outcomes are fictional. The full transcripts and detailed guides are in Chinese. Here’s how to start a similar conversation in Codex.
 
 ```text
-$life-reset Two months since my layoff. Stay in e-commerce or switch careers?
+$life-reset I lost my job
+two months ago. Should I stay
+in e-commerce or switch careers?
 ```
 
 ### Morning · Where do your actions and intentions diverge?
@@ -141,16 +146,14 @@ With Python and your confirmation, the full skill can produce a [checklist](exam
 
 **Terminals and editors**　Extract the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) and copy the whole `life-reset` folder to the appropriate directory. Or [install from a terminal](#command-line-install).
 
-| Agent | Manual installation and first message |
-| --- | --- |
-| **Codex CLI / IDE** | Copy to `~/.agents/skills/`. Start with `$life-reset`. |
-| **Claude Code** | Copy to `~/.claude/skills/`. Start with `/life-reset`. |
-| **Kimi Code CLI** | Copy to `~/.agents/skills/`. Start with `/skill:life-reset`. |
-| **Qwen Code** | Copy to `~/.qwen/skills/`. Start with `/life-reset`. |
-| **OpenClaw** | Copy to `~/.openclaw/skills/`. Start with `/skill life-reset`. |
-| **TRAE China / global** | Copy to `~/.trae-cn/skills/` / `~/.trae/skills/`. Ask for `life-reset` by name. |
-| **Tencent CodeBuddy** | Copy to `~/.codebuddy/skills/`. Ask for `life-reset` by name. |
-| **Cursor, OpenCode, Gemini CLI** | Copy to `~/.agents/skills/`. Ask for `life-reset` by name. |
+- **Codex CLI / IDE**　Copy to `~/.agents/skills/`. Start with `$life-reset`.
+- **Claude Code**　Copy to `~/.claude/skills/`. Start with `/life-reset`.
+- **Kimi Code CLI**　Copy to `~/.agents/skills/`. Start with `/skill:life-reset`.
+- **Qwen Code**　Copy to `~/.qwen/skills/`. Start with `/life-reset`.
+- **OpenClaw**　Copy to `~/.openclaw/skills/`. Start with `/skill life-reset`.
+- **TRAE China / global**　Copy to `~/.trae-cn/skills/` / `~/.trae/skills/`. Ask for `life-reset` by name.
+- **Tencent CodeBuddy**　Copy to `~/.codebuddy/skills/`. Ask for `life-reset` by name.
+- **Cursor, OpenCode, Gemini CLI**　Copy to `~/.agents/skills/`. Ask for `life-reset` by name.
 
 ### Command line install
 

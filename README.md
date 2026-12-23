@@ -25,14 +25,15 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 | 白天忙得停不下来，晚上又舍不得睡 | 弄清哪些事必须今晚做，哪些可以等到明天，给自己留一段没人打扰的时间。 |
 | 每次坚持几天就断了 | 回想最近一次没做成的经过，看看缺的是时间、方法，还是反馈。[看复盘](examples/return.md) |
 
-**需要空出一整天吗？** 不用。醒后留 15–30 分钟，白天照常工作生活，找六个空档各停一下。睡前回来聊聊今天发生的事，把明天要做的事排进日程。
-
 ## 第一次使用
+
+**需要空出一整天吗？** 不用。醒后留 15–30 分钟，白天照常工作生活，找六个空档各停一下。睡前回来聊聊今天发生的事，把明天要做的事排进日程。
 
 先[找到你用的 AI，下载并安装](#安装)。装好后，新开一个私人对话，选中 `life-reset`。还没有明确目标，也可以发这句。
 
 ```text
-请用 life-reset 陪我做一次完整的一日重启。最近每天都很忙，但说不清在忙什么。
+请用 life-reset 陪我做一日重启。
+最近每天都很忙，却说不清在忙什么。
 ```
 
 **开头几分钟，讲一件最近发生的事就够了。** 下面是一段示例。
@@ -66,7 +67,9 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 下面用一段[模拟求职对话](examples/restart/session.md)走完一天。人物、时间和求职结果均为虚构。如果你也在犹豫要不要转行，在 Codex 里可以这样开始。
 
 ```text
-$life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续找运营岗，还是转行？
+$life-reset 我被裁两个月了，
+每天都在刷招聘软件。
+该继续找运营岗，还是转行？
 ```
 
 ### 早晨，找出一个自己也没注意到的矛盾
@@ -141,16 +144,14 @@ $life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续�
 
 **在终端或编辑器使用**　[下载技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
 
-| Agent | 手动安装目录和首次调用 |
-| --- | --- |
-| **Codex** | 放到 `~/.agents/skills/`，在 CLI 或 IDE 里输入 `$life-reset`。 |
-| **Claude Code** | 放到 `~/.claude/skills/`，输入 `/life-reset`。 |
-| **Kimi Code CLI** | 放到 `~/.agents/skills/`，输入 `/skill:life-reset`。 |
-| **Qwen Code** | 放到 `~/.qwen/skills/`，输入 `/life-reset`。 |
-| **OpenClaw** | 在运行 Agent 的机器上，放到 `~/.openclaw/skills/`，输入 `/skill life-reset`。 |
-| **TRAE** | 国内版放到 `~/.trae-cn/skills/`，国际版放到 `~/.trae/skills/`。在对话中说「请用 life-reset 帮我梳理目标」。 |
-| **CodeBuddy** | 放到 `~/.codebuddy/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
-| **Cursor、OpenCode、Gemini CLI** | 放到 `~/.agents/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。 |
+- **Codex**　放到 `~/.agents/skills/`，在 CLI 或 IDE 里输入 `$life-reset`。
+- **Claude Code**　放到 `~/.claude/skills/`，输入 `/life-reset`。
+- **Kimi Code CLI**　放到 `~/.agents/skills/`，输入 `/skill:life-reset`。
+- **Qwen Code**　放到 `~/.qwen/skills/`，输入 `/life-reset`。
+- **OpenClaw**　在运行 Agent 的机器上，放到 `~/.openclaw/skills/`，输入 `/skill life-reset`。
+- **TRAE**　国内版放到 `~/.trae-cn/skills/`，国际版放到 `~/.trae/skills/`。在对话中说「请用 life-reset 帮我梳理目标」。
+- **CodeBuddy**　放到 `~/.codebuddy/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。
+- **Cursor、OpenCode、Gemini CLI**　放到 `~/.agents/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。
 
 ### 用命令安装
 

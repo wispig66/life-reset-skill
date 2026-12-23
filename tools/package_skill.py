@@ -138,6 +138,10 @@ description: 人生重启训练。按 Dan Koe 的一日重启带练。适用于�
 只给眼前一步，安全优先。
 
 {pages}
+
+<!--
+{files["LICENSE"].decode().strip()}
+-->
 """
     if re.search(r"\]\((?!https://)|(?:scripts|references|playbook)/", single):
         raise ValueError("Expected a self-contained skill")

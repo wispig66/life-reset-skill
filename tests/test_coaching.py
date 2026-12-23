@@ -73,7 +73,7 @@ class Coaching(unittest.TestCase):
         self.assertNotIn("所有分支查资源时，用宿主", single)
         self.assertIn("仅在宿主允许且具备查证能力时", single)
 
-    def test_install_tree_matches_both_archives(self):
+    def test_install_tree_and_downloads(self):
         files = {
             p.relative_to(SKILL).as_posix(): p.read_bytes()
             for p in SKILL.rglob("*")
@@ -82,6 +82,9 @@ class Coaching(unittest.TestCase):
         self.assertNotIn("tests", {n.split("/")[0] for n in files})
         refs = {p for p in files if p.startswith("references/")}
         self.assertTrue(refs)
+        notice = (ROOT / "LICENSE").read_bytes().strip()
+        self.assertEqual(files["LICENSE"].strip(), notice)
+        self.assertIn(notice, (ROOT / "downloads/life-reset.md").read_bytes())
         linked = re.findall(r"\]\((references/[^)#]+)", files["SKILL.md"].decode())
         self.assertEqual(refs, set(linked))
         for name, prefix in [("life-reset", "life-reset/"), ("life-reset-flat", "")]:

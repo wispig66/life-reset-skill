@@ -6,19 +6,19 @@
 
 ## 桌面端和网页
 
-用有访问权的账号登录 GitHub。点开对应文件，点右上角 **Download raw file**。不要上传整份仓库，也不要把 GitHub 凭证交给 Agent。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
+点下表中对应的文件即可下载。单文件版若在浏览器里显示为文字，右键点击链接，选「链接另存为」，保存为 `SKILL.md`。不要上传整份仓库，也不要把 GitHub 凭证交给 Agent。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
 
 | 产品和官方说明 | 选哪个文件 | 安装和启动 |
 | --- | --- | --- |
-| [Kimi Work 桌面端](https://www.kimi.com/features/skills) | [技能包](../downloads/life-reset.zip) | 在技能里上传本地 ZIP。在新对话里输入 `/`，选 `life-reset`。只想导入一个文件也可选[单文件](../downloads/life-reset.md)。 |
-| [腾讯 WorkBuddy](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) | [技能包](../downloads/life-reset.zip) | 「技能 → 添加技能 → 上传技能」。按选择窗口导入 ZIP，若要求文件夹，先解压再选 `life-reset`。在「已安装」中启用，打开新任务。 |
-| [百度搭子 DuMate 个人桌面版](https://cloud.baidu.com/discover/dumate-personal-skill-manage.html) | [技能包](../downloads/life-reset.zip) 或[单文件](../downloads/life-reset.md) | 「技能 → 安装技能 → 安装」，上传后打开开关。 |
-| [TraeWork](https://docs.trae.cn/work_skills) | [根目录 ZIP](../downloads/life-reset-flat.zip) | 「插件市场 → 技能 → 上传技能 → 确认」。在对话里输入 `/`，选 `life-reset`，也可从「已安装」点击「运行技能」。 |
-| [TRAE SOLO](https://developer.volcengine.com/articles/7598410511910502438) | [单文件](../downloads/life-reset.md) | 把文件放入新建的 `life-reset` 文件夹，改名为 `SKILL.md`。「设置 → 规则和技能 → 技能 → 创建」导入，在对话里说出技能名。 |
-| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | [技能包](../downloads/life-reset.zip) | 启用代码执行与文件创建。侧栏 Plugins → Add → Upload plugin。若仍显示 Customize，选 Skills → + → Create skill → Upload a skill。上传后启用并在新对话中点名使用。 |
-| [ChatGPT 工作区](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | [技能包](../downloads/life-reset.zip)，若窗口要求首层有 `SKILL.md` 则选[根目录 ZIP](../downloads/life-reset-flat.zip) | Plugins → Skills → Add → Upload from your computer。扫描通过后，在新对话输入 `@` 选中技能。没有入口时先检查账号和工作区权限。 |
-| [千问 AI 平台](https://platform.qianwenai.com/docs/agent-infra/skills/introduction) | [根目录 ZIP](../downloads/life-reset-flat.zip) | 在业务空间内创建自定义 Skill，上传后[挂载到自己的智能体](https://platform.qianwenai.com/docs/agent-infra/managed-agents/build-agent/skills)，进入该智能体的对话。 |
-| [扣子内的 TRAE 编程轻量版](https://docs.coze.cn/guides_vibe_coding_skill) | [根目录 ZIP](../downloads/life-reset-flat.zip) | 从首页输入框的「技能」上传技能包，在预览中确认已识别 `life-reset`，再开始新任务。 |
+| [Kimi Work 桌面端](https://www.kimi.com/features/skills) | [技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) | 在技能里上传本地 ZIP。在新对话里输入 `/`，选 `life-reset`。只想导入一个文件也可选[单文件](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)。 |
+| [腾讯 WorkBuddy](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) | [技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) | 「技能 → 添加技能 → 上传技能」。按选择窗口导入 ZIP，若要求文件夹，先解压再选 `life-reset`。在「已安装」中启用，打开新任务。 |
+| [百度搭子 DuMate 个人桌面版](https://cloud.baidu.com/discover/dumate-personal-skill-manage.html) | [技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) 或[单文件](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) | 「技能 → 安装技能 → 安装」，上传后打开开关。 |
+| [TraeWork](https://docs.trae.cn/work_skills) | [根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) | 「插件市场 → 技能 → 上传技能 → 确认」。在对话里输入 `/`，选 `life-reset`，也可从「已安装」点击「运行技能」。 |
+| [TRAE SOLO](https://developer.volcengine.com/articles/7598410511910502438) | [单文件](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) | 把文件放入新建的 `life-reset` 文件夹，改名为 `SKILL.md`。「设置 → 规则和技能 → 技能 → 创建」导入，在对话里说出技能名。 |
+| [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | [技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) | 启用代码执行与文件创建。侧栏 Plugins → Add → Upload plugin。若仍显示 Customize，选 Skills → + → Create skill → Upload a skill。上传后启用并在新对话中点名使用。 |
+| [ChatGPT 工作区](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | [技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，若窗口要求首层有 `SKILL.md` 则选[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) | Plugins → Skills → Add → Upload from your computer。扫描通过后，在新对话输入 `@` 选中技能。没有入口时先检查账号和工作区权限。 |
+| [千问 AI 平台](https://platform.qianwenai.com/docs/agent-infra/skills/introduction) | [根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) | 在业务空间内创建自定义 Skill，上传后[挂载到自己的智能体](https://platform.qianwenai.com/docs/agent-infra/managed-agents/build-agent/skills)，进入该智能体的对话。 |
+| [扣子内的 TRAE 编程轻量版](https://docs.coze.cn/guides_vibe_coding_skill) | [根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) | 从首页输入框的「技能」上传技能包，在预览中确认已识别 `life-reset`，再开始新任务。 |
 
 点名使用时可以说「请用 life-reset 帮我梳理一下。我想转行，学了两个月，还是没开始做作品」。
 
@@ -28,10 +28,10 @@
 
 ## 在终端安装
 
-需要 Node.js 22.20 以上、npx 和已登录的 [GitHub CLI](https://cli.github.com/)。在空目录运行前两行。已克隆过仓库，直接进入仓库根目录即可。
+需要 Git、Node.js 22.20 以上和 npx。在空目录运行前两行。已克隆过仓库，直接进入仓库根目录即可。
 
 ```bash
-gh repo clone wispig66/life-reset-skill
+git clone https://github.com/wispig66/life-reset-skill.git
 cd life-reset-skill
 ```
 
@@ -45,9 +45,9 @@ npx skills@1.11.0 add ./skills/life-reset -g -a kimi-code-cli --copy
 
 ## Manual install
 
-[下载技能包](../downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到下表第三列。若已经克隆源码，可直接复制 `skills/life-reset/`。`~` 代表当前用户主目录。Windows 可以在资源管理器地址栏输入 `%USERPROFILE%` 打开主目录。按需要创建缺少的文件夹。
+[下载技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到下表第三列。若已经克隆源码，可直接复制 `skills/life-reset/`。`~` 代表当前用户主目录。Windows 可以在资源管理器地址栏输入 `%USERPROFILE%` 打开主目录。按需要创建缺少的文件夹。
 
-Download the [folder ZIP](../downloads/life-reset.zip), extract it and put the whole `life-reset` folder inside the directory in the last column. Keep its supporting files. [Start your first session](../README.en.md#first-session).
+Download the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip), extract it and put the whole `life-reset` folder inside the directory in the last column. Keep its supporting files. [Start your first session](../README.en.md#first-session).
 
 表内是 [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 1.11.0 的实测写入位置。自定义配置可能改变客户端读取的位置。
 
@@ -97,6 +97,6 @@ Download the [folder ZIP](../downloads/life-reset.zip), extract it and put the w
 ## 找不到技能怎么办
 
 1. **列表里没有。** 检查目录。以 Codex 为例，路径应为 `~/.agents/skills/life-reset/SKILL.md`，中间只有一层 `life-reset`。若在远程服务器或容器运行，把文件放在运行 Agent 的账号下。
-2. **导入失败。** 客户端要求根目录有 `SKILL.md` 时用 [life-reset-flat.zip](../downloads/life-reset-flat.zip)。要求一个技能文件夹时用 [life-reset.zip](../downloads/life-reset.zip)。账号缺少技能权限时，请检查工作区设置。
+2. **导入失败。** 客户端要求根目录有 `SKILL.md` 时用 [life-reset-flat.zip](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)。要求一个技能文件夹时用 [life-reset.zip](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。账号缺少技能权限时，请检查工作区设置。
 3. **装了却没有调用。** 启用后重开会话或重启客户端。选中技能或使用上表的命令。只想在一个项目里用时，Kimi Code 和 OpenCode 可将文件夹放在项目的 `.agents/skills/`。[OpenClaw](https://docs.openclaw.ai/skills) 可用工作区的 `skills/life-reset/`。不要在共享项目里保存个人进度。
 4. **只能在对话里看到计划。** 生成文件需要完整技能和运行脚本的权限。检查 `scripts/reset.py`、[Python 环境](verification.md)和指定目录的读写权限。生成日历后还要自行导入并核对通知。

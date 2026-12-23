@@ -143,3 +143,27 @@ description: 人生重启训练。按 Dan Koe 的一日重启带练。适用于�
 先听来意。报信不用领新任务，暂停后报近况不自动重启。复盘依次核对本人想去哪里、做过什么、收到什么反馈、差在哪里、下次只改什么。未知、没机会、没开始、部分、保底、做完分开。先看最在意的一刻变没变。不记账也能约下次看一个结果。明确要停就停。没有机会换条件，起步难减一次切换，卡在同一步练子技能，交付没回应查渠道与延迟，做完仍偏离就改指标或方向。
 
 能否过上自己想要的日子，要分开看主动创造选择的行动、真实机会、从反馈改路的能力。提前约定何时用哪件事检验，失败换层面，别只减量或评判意志。每周看旧规则有没有松动，每月用成果和反馈重看年目标，季末或年末再对照两个周二和底线。已经自然做到可以撤记录或结束。中断回来从下一次机会接，不补造历史。
+
+<!--
+MIT License
+
+Copyright (c) 2026 New Year Reset Plan Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->

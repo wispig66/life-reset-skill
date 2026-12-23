@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">中文</a> · <a href="#first-session"><b>Start</b></a> · <a href="#installation">Install</a> · <a href="#the-one-day-reset">The day</a> · <a href="#your-one-page-plan">Sample plan</a>
+  <a href="README.md">中文</a> · <a href="#first-session"><b>Start</b></a> · <a href="#installation">Download &amp; install</a> · <a href="#the-one-day-reset">The day</a> · <a href="#your-one-page-plan">Sample plan</a>
 </p>
 
 ## Take a day to decide what you want your days to look like
@@ -25,47 +25,49 @@ Say you want a job that lets you eat dinner with your family. You see a familiar
 | You work all day and keep putting off bedtime. | Separate messages that need an answer tonight from those that can wait. Protect some uninterrupted time. |
 | You keep giving up after a few days. | Revisit the last missed opportunity. Check whether you had the time, the skills and a way to get feedback. [See a review](examples/return.md) |
 
+**Do I need a whole day off?** No. Set aside 15–30 minutes after waking. Go about your day with six brief pauses. Come back before bed to talk through what happened and make time for tomorrow’s first steps.
+
 ## First session
 
-[Install Life Reset for your agent](#installation), open a private chat and select `life-reset`. If you’re still figuring out what you want to change, try this.
+[Find your app and install Life Reset](#installation). Open a private chat, select `life-reset` and send this, even if you don’t have a goal yet.
 
 ```text
-Use life-reset to walk me through a full one-day reset. I’m busy every day but I couldn’t tell you where the time goes.
+Use life-reset for a full one-day reset. I’m always busy. Where does my time go?
 ```
 
 **Start with one moment from your day.** Here’s how the first few minutes might sound.
 
-> **Life Reset**　What did you most want to do yesterday that you never got around to?
->
+**Life Reset**　What did you most want to do yesterday that you never got around to?
+
 > **You**　Have dinner with Dad. The food was on the table when the work chat pinged. I went straight back to my laptop.
->
-> **Life Reset**　Do you remember what the message said?
->
+
+**Life Reset**　Do you remember what the message said?
+
 > **You**　“Any time before tomorrow’s meeting is fine.” I wrote back, “On it now.”
->
-> **Life Reset**　They said “tomorrow.” You said “now.” Next time a message comes in, pause before you reply. Compare the deadline they gave you with the one you’re about to set for yourself.
 
-If you already have a decision on your mind, lead with it. Here’s how to start the [job search example](#the-one-day-reset) in Codex.
+**Life Reset**　**They said “tomorrow.” You said “now.”** Next time a request comes in, notice what deadline you’re about to offer.
 
-```text
-$life-reset I was laid off two months ago. I check job listings every morning. Should I stay in e-commerce or switch careers?
-```
+Keep your notes private and close the chat between check-ins. The coach helps you pick six times to pause. Set your own alarms. With the full skill and an app that supports reminders, you can also authorize the app to set them. Check that they’re scheduled.
 
-Write, speak or think privately. You can keep your notes to yourself and close the chat between check-ins.
-
-| When you return | What you might say |
+| When to return to the same chat | What you might say |
 | --- | --- |
-| After the morning exercise | “I’m keeping my notes private. I have meetings this afternoon. Help me time the reminders.” |
-| In the moment | “I nearly dismissed a job without reading the description.” |
-| At bedtime | “Something happened that changed my mind. Help me plan tomorrow around it.” |
+| After the morning exercise | “I’m keeping my notes private. Help me fit the pauses around my afternoon meetings.” |
+| When it happens again | “A colleague asked about tomorrow’s report. I almost said ‘right now’ again. This time I asked when they needed it.” |
+| At bedtime | “I had dinner with Dad tonight. What could I say if it’s my boss asking tomorrow?” |
 
-The full day is the default. Pause and pick up where you left off, or explicitly ask to try just one step.
+The full day is the default. Short on time? Ask to try just one step. If you switch chats, bring a sentence about where you left off.
 
 ## The one-day reset
 
 ![Morning reflection, six pauses, an evening plan and follow-up](assets/day-en.svg)
 
-This example is adapted from a [simulated job search](examples/restart/session.md). The person and outcomes are fictional. The full transcripts and detailed guides are in Chinese.
+### Two months after a layoff, is it time to switch careers?
+
+Follow a [simulated job search](examples/restart/session.md) through one day. The person and outcomes are fictional. The full transcripts and detailed guides are in Chinese. Here’s how to start a similar conversation in Codex.
+
+```text
+$life-reset Two months since my layoff. Stay in e-commerce or switch careers?
+```
 
 ### Morning · Where do your actions and intentions diverge?
 
@@ -118,20 +120,26 @@ With Python and your confirmation, the full skill can produce a [checklist](exam
 
 ## Installation
 
-**Desktop and web**　Pick one option. On GitHub, open the file and click **Download raw file**. Private repositories require an account with access.
+**Choose one file** for your app. For Codex, Claude Code and other terminals or editors, see [install paths](docs/install.md#manual-install) or [install from the command line](#command-line-install).
+
+- [Download the folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) for Claude, Kimi Work, WorkBuddy and Baidu DuMate. It contains a single `life-reset` folder.
+- [Download the flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) for TraeWork, Qianwen and apps that expect `SKILL.md` at the top level. Both ZIPs have the same features.
+- [Download the single-file skill](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) for TRAE SOLO and other single-file importers. It includes the full coaching exercises without export scripts. If your browser displays text, right-click the link and choose **Save link as**. Name the file `SKILL.md`.
+
+**Desktop and web**　Import the file for your app, enable the skill and [start your first session](#first-session).
 
 | Agent | Install and start |
 | --- | --- |
-| **Claude** | Plugins → Add → Upload plugin. Upload the [folder ZIP](downloads/life-reset.zip) intact. Enable the skill and ask for `life-reset` by name. |
-| **ChatGPT with Skills enabled** | Plugins → Skills → Add → Upload from your computer. Use the [folder ZIP](downloads/life-reset.zip) or the [flat ZIP](downloads/life-reset-flat.zip) if the uploader requires `SKILL.md` at the root. After the scan, type `@` and select `life-reset`. |
-| **Kimi Work desktop** | Upload the [folder ZIP](downloads/life-reset.zip) in Skills. Type `/` and select `life-reset`. |
-| **Tencent WorkBuddy** | Skills → Add skill → Upload skill. Choose the [folder ZIP](downloads/life-reset.zip). If prompted for a folder, extract it and choose `life-reset`. Enable it under Installed and ask for it by name. |
-| **Baidu DuMate Personal** | Skills → Install skill → Install. Upload the [folder ZIP](downloads/life-reset.zip). Enable it and ask for it by name. |
-| **TraeWork** | Plugin marketplace → Skills → Upload skill. Upload the [flat ZIP](downloads/life-reset-flat.zip) intact. Type `/` and select `life-reset`. |
-| **TRAE SOLO** | Rename the [single-file skill](downloads/life-reset.md) to `SKILL.md`. Import it under Settings → Rules & Skills → Skills → Create. Ask for `life-reset` by name. |
-| **Qianwen AI Platform** | Create a custom skill in your workspace, upload the [flat ZIP](downloads/life-reset-flat.zip) and attach it to your agent. Open that agent and ask for `life-reset` by name. |
+| **Claude** | Plugins → Add → Upload plugin. Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) intact. Enable the skill and ask for `life-reset` by name. |
+| **ChatGPT with Skills enabled** | Plugins → Skills → Add → Upload from your computer. Use the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) or the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) if the uploader requires `SKILL.md` at the root. After the scan, type `@` and select `life-reset`. |
+| **Kimi Work desktop** | Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) in Skills. Type `/` and select `life-reset`. |
+| **Tencent WorkBuddy** | Skills → Add skill → Upload skill. Choose the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip). If prompted for a folder, extract it and choose `life-reset`. Enable it under Installed and ask for it by name. |
+| **Baidu DuMate Personal** | Skills → Install skill → Install. Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip). Enable it and ask for it by name. |
+| **TraeWork** | Plugin marketplace → Skills → Upload skill. Upload the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) intact. Type `/` and select `life-reset`. |
+| **TRAE SOLO** | Rename the [single-file skill](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) to `SKILL.md`. Import it under Settings → Rules & Skills → Skills → Create. Ask for `life-reset` by name. |
+| **Qianwen AI Platform** | Create a custom skill in your workspace, upload the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) and attach it to your agent. Open that agent and ask for `life-reset` by name. |
 
-**Terminals and editors**　Extract the [folder ZIP](downloads/life-reset.zip) and copy the whole `life-reset` folder to the appropriate directory. Or [install from a terminal](#command-line-install).
+**Terminals and editors**　Extract the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) and copy the whole `life-reset` folder to the appropriate directory. Or [install from a terminal](#command-line-install).
 
 | Agent | Manual installation and first message |
 | --- | --- |
@@ -146,10 +154,10 @@ With Python and your confirmation, the full skill can produce a [checklist](exam
 
 ### Command line install
 
-With Node.js 22.20+, npx and an authenticated GitHub CLI, run these commands from an empty directory. Choose your agent and confirm the destination. Already cloned? Run just the last line from the repository root.
+With Git, Node.js 22.20+ and npx, run these commands from an empty directory. Choose your agent and confirm the destination. Already cloned? Run just the last line from the repository root.
 
 ```bash
-gh repo clone wispig66/life-reset-skill
+git clone https://github.com/wispig66/life-reset-skill.git
 cd life-reset-skill
 npx skills@1.11.0 add ./skills/life-reset -g --copy
 ```

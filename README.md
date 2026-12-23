@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="README.en.md">English</a> · <a href="#第一次使用"><b>开始训练</b></a> · <a href="#安装">安装</a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
+  <a href="README.en.md">English</a> · <a href="#第一次使用"><b>开始训练</b></a> · <a href="#安装">下载与安装</a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
 </p>
 
 ## 一日重启，想清楚下一步怎么走
@@ -25,47 +25,49 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 | 白天忙得停不下来，晚上又舍不得睡 | 弄清哪些事必须今晚做，哪些可以等到明天，给自己留一段没人打扰的时间。 |
 | 每次坚持几天就断了 | 回想最近一次没做成的经过，看看缺的是时间、方法，还是反馈。[看复盘](examples/return.md) |
 
+**需要空出一整天吗？** 不用。醒后留 15–30 分钟，白天照常工作生活，找六个空档各停一下。睡前回来聊聊今天发生的事，把明天要做的事排进日程。
+
 ## 第一次使用
 
-还没装？先在[安装指南](#安装)里找到你用的 Agent。装好后，新开一个私人对话，选中 `life-reset`。即使还没有明确目标，也可以直接发这句。
+先[找到你用的 AI，下载并安装](#安装)。装好后，新开一个私人对话，选中 `life-reset`。还没有明确目标，也可以发这句。
 
 ```text
 请用 life-reset 陪我做一次完整的一日重启。最近每天都很忙，但说不清在忙什么。
 ```
 
-**开头几分钟，讲一件最近发生的事就够了。**
+**开头几分钟，讲一件最近发生的事就够了。** 下面是一段示例。
 
-> **Life Reset**　昨天你原本想做什么，结果一忙就没顾上？
->
+**Life Reset**　昨天你原本想做什么，结果一忙就没顾上？
+
 > **你**　想陪我爸吃饭。菜都端上来了，工作群一响，我就又去开电脑了。
->
-> **Life Reset**　还记得那条消息是怎么说的吗？
->
+
+**Life Reset**　还记得那条消息是怎么说的吗？
+
 > **你**　同事说「明早开会前给我就行」。我当时就回了句「马上」。
->
-> **Life Reset**　同事说的是「明早」，你给自己定的是「马上」。今天再碰到这种消息，先别急着回。看看对方要的时间，和你打算答应的时间，差了多久。
 
-如果已经有件事放不下，直接从它说起。比如在 Codex 里输入下面这句，就能开始文中的[求职练习](#一日重启怎么做)。
+**Life Reset**　**同事说的是「明早」，你给自己定的是「马上」。** 今天再碰到这种消息，先看看对方几点要，再想想你打算答应几点交。
 
-```text
-$life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续找运营岗，还是转行？
-```
+想法可以写在纸上、说出来或留在心里。和教练选好六个时间，设好闹钟，就可以关掉聊天了。用完整版且 AI 支持设置提醒时，也可以授权它代设，记得检查提醒是否生效。
 
-想法可以写在纸上、说出来或留在心里。你不用交出日记，也不用整天开着聊天窗口。
-
-| 什么时候回来 | 可以这样接着说 |
+| 什么时候回到这段对话 | 可以这样接着说 |
 | --- | --- |
-| 早晨想了一会儿 | 「我写完了，想自己留着。今天下午有会，帮我排一下白天的提醒。」 |
-| 白天碰到老习惯 | 「刚看到一份工作，职责还没读，就想划走了。」 |
-| 睡前 | 「今天有一件事跟早上想的不一样。陪我看看，再把明天排出来。」 |
+| 早晨想了一会儿 | 「我写完了，想自己留着。下午有会，帮我挑几个能停下来的时间。」 |
+| 白天又碰到类似的事 | 「同事又来问进度了。我差点回了个『马上』，这次先问了他几点要。」 |
+| 睡前 | 「今晚我陪我爸吃完了饭。明天要是老板来催，我该怎么回？」 |
 
-默认走完整的一天。中途可以停，下次从上次那件事接着聊。只想先试一步，直接告诉教练。
+默认走完这一天。现在只有几分钟，可以直接说「先陪我看这一件事」。换了对话，带上一句上次聊到哪里就行。
 
 ## 一日重启怎么做？
 
 ![一日重启的三个时段和之后的复盘](assets/day.svg)
 
-下面是一次[模拟求职对话](examples/restart/session.md)的节选。人物、时间和求职结果均为虚构。
+### 被裁两个月，要不要转行？
+
+下面用一段[模拟求职对话](examples/restart/session.md)走完一天。人物、时间和求职结果均为虚构。如果你也在犹豫要不要转行，在 Codex 里可以这样开始。
+
+```text
+$life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续找运营岗，还是转行？
+```
 
 ### 早晨，找出一个自己也没注意到的矛盾
 
@@ -118,20 +120,26 @@ $life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续�
 
 ## 安装
 
-**在网页或桌面端使用**　按下表选一种。打开文件后点右上角的 **Download raw file**。私有仓库需先登录有访问权限的 GitHub 账号。
+**只需下载一个文件。** 不确定选哪个，就在下表找你用的产品，点同一行的链接。用 Codex、Claude Code 等工具，可以[查看安装目录](docs/install.md#manual-install)或[用命令安装](#用命令安装)。
+
+- [下载完整版 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)　适合 Kimi Work、WorkBuddy、百度搭子、Claude 等。解压后是一个 `life-reset` 文件夹。
+- [下载根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)　适合 TraeWork、千问 AI 平台等要求打开压缩包就看到 `SKILL.md` 的产品。与完整版功能相同。
+- [下载单文件版](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)　适合 TRAE SOLO 等只导入一个文件的产品。保留整套对话练习，不含导出脚本。若浏览器显示文字，右键点击下载链接，选「链接另存为」，保存为 `SKILL.md`。
+
+**网页和桌面端**　按下表导入，启用后[回到第一句话](#第一次使用)。
 
 | 产品 | 怎么安装和启动 |
 | --- | --- |
-| **Kimi Work** | 桌面端「技能」里上传[技能包](downloads/life-reset.zip)。输入 `/`，选 `life-reset`。 |
-| **WorkBuddy** | 「技能 → 添加技能 → 上传技能」，选[技能包](downloads/life-reset.zip)。若要求文件夹，解压后选 `life-reset`。在「已安装」中启用。 |
-| **百度搭子** | DuMate 个人版「技能 → 安装技能 → 安装」，上传[技能包](downloads/life-reset.zip)，打开技能开关。 |
-| **TraeWork** | 「插件市场 → 技能 → 上传技能」，选[根目录 ZIP](downloads/life-reset-flat.zip)，不解压。输入 `/`，选 `life-reset`。 |
-| **TRAE SOLO** | 下载[单文件技能](downloads/life-reset.md)，改名为 `SKILL.md`，在「设置 → 规则和技能 → 技能 → 创建」导入。 |
-| **千问 AI 平台** | 在业务空间创建自定义技能，上传[根目录 ZIP](downloads/life-reset-flat.zip)，挂载到智能体，再打开该智能体。 |
-| **Claude** | 在 Plugins → Add → Upload plugin 上传[技能包](downloads/life-reset.zip)，不解压。在技能列表中启用。 |
-| **ChatGPT** | 有权限的工作区在 Plugins → Skills → Add → Upload from your computer 上传[技能包](downloads/life-reset.zip)。如要求首层包含 `SKILL.md`，选[根目录 ZIP](downloads/life-reset-flat.zip)。扫描通过后，输入 `@` 选 `life-reset`。 |
+| **Kimi Work** | 桌面端「技能」里上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。输入 `/`，选 `life-reset`。 |
+| **WorkBuddy** | 「技能 → 添加技能 → 上传技能」，选[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。若要求文件夹，解压后选 `life-reset`。在「已安装」中启用。 |
+| **百度搭子** | DuMate 个人版「技能 → 安装技能 → 安装」，上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，打开技能开关。 |
+| **TraeWork** | 「插件市场 → 技能 → 上传技能」，选[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)，不解压。输入 `/`，选 `life-reset`。 |
+| **TRAE SOLO** | 下载[单文件技能](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)，改名为 `SKILL.md`，在「设置 → 规则和技能 → 技能 → 创建」导入。 |
+| **千问 AI 平台** | 在业务空间创建自定义技能，上传[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)，挂载到智能体，再打开该智能体。 |
+| **Claude** | 在 Plugins → Add → Upload plugin 上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，不解压。在技能列表中启用。 |
+| **ChatGPT** | 有权限的工作区在 Plugins → Skills → Add → Upload from your computer 上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。如要求首层包含 `SKILL.md`，选[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)。扫描通过后，输入 `@` 选 `life-reset`。 |
 
-**在终端或编辑器使用**　[下载技能包](downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
+**在终端或编辑器使用**　[下载技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
 
 | Agent | 手动安装目录和首次调用 |
 | --- | --- |
@@ -146,10 +154,10 @@ $life-reset 我被裁两个月了，每天都在刷招聘软件。是该继续�
 
 ### 用命令安装
 
-需要 Node.js 22.20 以上、npx 和已登录的 GitHub CLI。在空目录运行，按提示选择你的 Agent。已经克隆过仓库，直接在仓库根目录运行最后一行。
+需要 Git、Node.js 22.20 以上和 npx。在空目录运行，按提示选择你的 Agent。已经克隆过仓库，直接在仓库根目录运行最后一行。
 
 ```bash
-gh repo clone wispig66/life-reset-skill
+git clone https://github.com/wispig66/life-reset-skill.git
 cd life-reset-skill
 npx skills@1.11.0 add ./skills/life-reset -g --copy
 ```

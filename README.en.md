@@ -19,7 +19,7 @@ Say you want a job that lets you eat dinner with your family. You see a familiar
 
 Maybe it’s the title. You worked hard to become a manager. Taking an individual contributor role feels like a step back. **You want your evenings back, but the jobs you’re picking protect the way you see yourself.**
 
-**Life Reset is an AI coaching skill for a one-day reset.** Start with a choice you made recently. Watch what happens as you go about your day. By evening you can turn what you learned into a [one-page plan](#your-one-page-plan) for the year, a project for the month and a time to start tomorrow.
+**Life Reset is an AI coaching skill for a one-day reset.** You don’t need a day off. Set aside **15–30 minutes after waking** to talk through a recent choice. Pause briefly six times as you go about your day. Before bed, turn what you noticed into a [one-page plan](#your-one-page-plan) with a direction for the year, a project for the month and a time to start tomorrow.
 
 | When you feel stuck | What you can work out together |
 | --- | --- |
@@ -27,21 +27,38 @@ Maybe it’s the title. You worked hard to become a manager. Taking an individua
 | You work all day and keep putting off bedtime. | Separate messages that need an answer tonight from those that can wait. Protect some uninterrupted time. |
 | You keep giving up after a few days. | Revisit the last missed opportunity. Check whether you had the time, the skills and a way to get feedback. [See a review](examples/return.md) |
 
+### How does the conversation change with Life Reset?
+
+We ran the same simulated job search twice. In the third round, the job seeker said the following.
+
+> My stomach drops whenever I see “sole responsibility for the entire store’s sales” in a job listing. I still hit Apply.
+
+- **Without the skill**, the AI invites them to look back over six years of work and complete four sentences, including “Something I do well but find exhausting every time is…”
+- **With Life Reset**, the coach brings them back to the moment they hit Apply. “Judging by that action alone, what were you hoping to get?”
+
+[Read all three rounds of this comparison in Chinese](examples/restart/compare.md).
+
 ## First session
 
-**If your assistant can add skills from GitHub**, open a private chat in Codex, Claude Code or a similar app. Send the message below. Feel free to replace the last line with whatever’s on your mind.
+**Already have Life Reset?** [Start a conversation](#start-a-conversation).
+
+**Adding it for the first time?** If you use Codex, Claude Code or another assistant that can add skills from GitHub, send this message.
 
 ```text
 Please install this skill.
 https://github.com/wispig66/life-reset-skill/tree/main/skills/life-reset
+```
 
+For Claude, ChatGPT, Kimi Work and other apps with a skill uploader, [find your app here](docs/install.md#upload-a-skill).
+
+### Start a conversation
+
+Select `life-reset` in a private chat and send the message below. Replace the last line with whatever’s on your mind.
+
+```text
 Use life-reset to guide me through a full one-day reset.
 I’m busy all day, but I can’t say where the time goes.
 ```
-
-**Using Claude, ChatGPT, Kimi Work or another app with a skill uploader?** [Find your app here](docs/install.md#upload-a-skill).
-
-**Already added the skill or asked to open a new chat?** Select `life-reset` and send just the last two lines.
 
 ### What do we talk about first?
 
@@ -57,11 +74,9 @@ You don’t need a goal yet. Here’s a fictional conversation that starts with 
 
 **Life Reset**　**They said “tomorrow.” You said “now.”** Next time a request comes in, notice what deadline you’re about to offer.
 
-Later that day, a colleague asks for an update. This time you ask, “When do you need it?” They reply, “Ten tomorrow morning.”
+Pick times to pause with the coach, set reminders and close the chat. You can keep your notes on paper.
 
-### Do I need a whole day off?
-
-No. Set aside 15–30 minutes after waking. Pick six brief pauses with the coach, set reminders and close the chat. You can keep your notes on paper. Before bed, come back to the same chat with what happened.
+Later that day, a colleague asks for an update. This time you ask, “When do you need it?” They reply, “Ten tomorrow morning.” Before bed, you return to the same chat.
 
 > I got to have dinner with Dad tonight. But if my boss asks tomorrow, I’ll probably still say “On it now.”
 

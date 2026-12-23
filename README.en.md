@@ -131,6 +131,8 @@ With Python and your confirmation, the full skill can produce a [checklist](exam
 - [Download the flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) for TraeWork, Qianwen and apps that expect `SKILL.md` at the top level. Both ZIPs have the same features.
 - [Download the single-file skill](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) for TRAE SOLO and other single-file importers. It includes the full coaching exercises without export scripts. If your browser displays text, right-click the link and choose **Save link as**. Name the file `SKILL.md`.
 
+**Download blocked?** [Download the repository ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip), extract it and open `downloads/`. Pick the file for your app. Upload only that file.
+
 **Desktop and web**　Import the file for your app, enable the skill and [start your first session](#first-session).
 
 | Agent | Install and start |

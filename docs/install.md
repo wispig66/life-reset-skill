@@ -6,7 +6,9 @@
 
 ## 桌面端和网页
 
-点下表中对应的文件即可下载。单文件版若在浏览器里显示为文字，右键点击链接，选「链接另存为」，保存为 `SKILL.md`。不要上传整份仓库，也不要把 GitHub 凭证交给 Agent。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
+点下表中对应的文件即可下载。单文件版若在浏览器里显示为文字，右键点击链接，选「链接另存为」，保存为 `SKILL.md`。请勿把 GitHub 凭证交给 Agent。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
+
+**点了没反应？** 也可以[下载仓库 ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip)，解压后打开 `downloads/`，从里面取出对应文件。请勿把整个仓库上传到 AI。
 
 | 产品和官方说明 | 选哪个文件 | 安装和启动 |
 | --- | --- | --- |

@@ -129,6 +129,8 @@ $life-reset 我被裁两个月了，
 - [下载根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)　适合 TraeWork、千问 AI 平台等要求打开压缩包就看到 `SKILL.md` 的产品。与完整版功能相同。
 - [下载单文件版](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)　适合 TRAE SOLO 等只导入一个文件的产品。保留整套对话练习，不含导出脚本。若浏览器显示文字，右键点击下载链接，选「链接另存为」，保存为 `SKILL.md`。
 
+**点了没反应？** 也可以[下载仓库 ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip)，解压后打开 `downloads/`，从里面取出对应文件。请勿把整个仓库上传到 AI。
+
 **网页和桌面端**　按下表导入，启用后[回到第一句话](#第一次使用)。
 
 | 产品 | 怎么安装和启动 |

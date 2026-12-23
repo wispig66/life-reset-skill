@@ -4,9 +4,11 @@
 
 先认准你打开的产品。**Kimi Work 和 Kimi Code、Claude 和 Claude Code 用不同的安装方式。** 有「上传技能」按钮就按下表导入。用编辑器、终端或自己部署的 Agent，可以[直接放文件夹](#manual-install)或[运行安装命令](#在终端安装)。
 
+**把链接发给助手后，它说打不开？** 先在自己的浏览器里确认能访问[技能目录](https://github.com/wispig66/life-reset-skill/tree/main/skills/life-reset)。浏览器的登录权限未必和助手相同。能看到文件的话，可以按下表导入，或[手动放入技能目录](#manual-install)。不用把账号、密码或令牌发到对话里。
+
 ## 桌面端和网页
 
-点下表中对应的文件即可下载。单文件版若在浏览器里显示为文字，右键点击链接，选「链接另存为」，保存为 `SKILL.md`。请勿把 GitHub 凭证交给 Agent。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
+点下表中对应的文件即可下载。单文件版若在浏览器里显示为文字，右键点击链接，选「链接另存为」，保存为 `SKILL.md`。安装前可以先[检查技能内容](../skills/life-reset/SKILL.md)。
 
 **点了没反应？** 也可以[下载仓库 ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip)，解压后打开 `downloads/`，从里面取出对应文件。请勿把整个仓库上传到 AI。
 
@@ -102,3 +104,32 @@ Download the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/
 2. **导入失败。** 客户端要求根目录有 `SKILL.md` 时用 [life-reset-flat.zip](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)。要求一个技能文件夹时用 [life-reset.zip](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。账号缺少技能权限时，请检查工作区设置。
 3. **装了却没有调用。** 启用后重开会话或重启客户端。选中技能或使用上表的命令。只想在一个项目里用时，Kimi Code 和 OpenCode 可将文件夹放在项目的 `.agents/skills/`。[OpenClaw](https://docs.openclaw.ai/skills) 可用工作区的 `skills/life-reset/`。不要在共享项目里保存个人进度。
 4. **只能在对话里看到计划。** 生成文件需要完整技能和运行脚本的权限。检查 `scripts/reset.py`、[Python 环境](verification.md)和指定目录的读写权限。生成日历后还要自行导入并核对通知。
+
+## Upload a skill
+
+Choose your app below. Use a private workspace with Skills enabled. If you see a sign-in prompt, sign in to GitHub yourself. Keep credentials out of chat.
+
+| Agent | Install and start |
+| --- | --- |
+| **Claude** | Plugins → Add → Upload plugin. Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) intact. Enable the skill and ask for `life-reset` by name. |
+| **ChatGPT with Skills enabled** | Plugins → Skills → Add → Upload from your computer. Use the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) or the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) if the uploader requires `SKILL.md` at the root. After the scan, type `@` and select `life-reset`. |
+| **Kimi Work desktop** | Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip) in Skills. Type `/` and select `life-reset`. |
+| **Tencent WorkBuddy** | Skills → Add skill → Upload skill. Choose the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip). If prompted for a folder, extract it and choose `life-reset`. Enable it under Installed and ask for it by name. |
+| **Baidu DuMate Personal** | Skills → Install skill → Install. Upload the [folder ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip). Enable it and ask for it by name. |
+| **TraeWork** | Plugin marketplace → Skills → Upload skill. Upload the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) intact. Type `/` and select `life-reset`. |
+| **TRAE SOLO** | Rename the [single-file skill](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md) to `SKILL.md`. Import it under Settings → Rules & Skills → Skills → Create. Ask for `life-reset` by name. |
+| **Qianwen AI Platform** | Create a custom skill in your workspace, upload the [flat ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip) and attach it to your agent. Open that agent and ask for `life-reset` by name. |
+
+Once enabled, [start your first session](../README.en.md#first-session). For editors and command-line tools you can also [copy the skill folder manually](#manual-install).
+
+## Command line install
+
+With Git, Node.js 22.20+ and npx, run these commands from an empty directory. Choose your agent and confirm the destination. Already cloned? Run just the last line from the repository root.
+
+```bash
+git clone https://github.com/wispig66/life-reset-skill.git
+cd life-reset-skill
+npx skills@1.11.0 add ./skills/life-reset -g --copy
+```
+
+For Codex, check that you have `~/.agents/skills/life-reset/SKILL.md` with no extra enclosing folder. Enable the skill and restart the client.

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="README.en.md">English</a> · <a href="#第一次使用"><b>开始训练</b></a> · <a href="#安装">下载与安装</a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
+  <a href="README.en.md">English</a> · <a href="#第一次使用"><b>开始训练</b></a> · <a href="#一日重启怎么做">一日重启</a> · <a href="#我的一页重启计划">看一页计划</a>
 </p>
 
 ## 一日重启，想清楚下一步怎么走
@@ -16,6 +16,8 @@
 Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1)里，请你把这一天从早到晚想一遍。你可能会发现，每天重复的某个选择，正把你带离你想过的生活。
 
 比如，你想换份工作，好好陪家人吃顿晚饭。可一打开招聘软件，看到熟悉的主管职位，明知道晚上还得随时回消息，手指还是点了「申请」。那一刻，你舍不得放下的是什么？
+
+也许是「主管」这两个字。好不容易升上来，再去做专员，总觉得自己退了一步。**你想换一种生活，也想保住现在的身份。**
 
 **Life Reset 是一款陪你做「一日重启」的 AI 教练 Skill。** 早晨从最近卡住的一件事聊起，白天照常生活，看看自己在关键时刻怎么选。晚上一起整理成[一页计划](#我的一页重启计划)，写清这一年想改变什么、这个月怎么试、明天几点开始。
 
@@ -27,16 +29,23 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 
 ## 第一次使用
 
-**需要空出一整天吗？** 不用。醒后留 15–30 分钟，白天照常工作生活，找六个空档各停一下。睡前回来聊聊今天发生的事，把明天要做的事排进日程。
-
-先[找到你用的 AI，下载并安装](#安装)。装好后，新开一个私人对话，选中 `life-reset`。还没有明确目标，也可以发这句。
+在 **Codex、Claude Code** 等支持从 GitHub 添加技能的助手里，新开私人对话，发送下面这段话。最后一句换成你的近况就好。
 
 ```text
-请用 life-reset 陪我做一日重启。
+请帮我安装这个 Skill。
+https://github.com/wispig66/life-reset-skill/tree/main/skills/life-reset
+
+请用 life-reset 陪我做一次完整的一日重启。
 最近每天都很忙，却说不清在忙什么。
 ```
 
-**开头几分钟，讲一件最近发生的事就够了。** 下面是一段示例。
+**用 Kimi Work、WorkBuddy、TRAE SOLO、Claude 或 ChatGPT？** 先[按产品添加技能](docs/install.md#桌面端和网页)。
+
+**已经添加过，或助手提示要新开对话？** 选中 `life-reset`，只发最后两行。
+
+### 刚开始聊什么？
+
+哪怕还没想好目标，也可以从昨天的一顿饭聊起。下面是一段模拟对话。
 
 **Life Reset**　昨天你原本想做什么，结果一忙就没顾上？
 
@@ -46,17 +55,21 @@ Dan Koe 在[《如何用一天重启人生》](https://letters.thedankoe.com/p/h
 
 > **你**　同事说「明早开会前给我就行」。我当时就回了句「马上」。
 
-**Life Reset**　**同事说的是「明早」，你给自己定的是「马上」。** 今天再碰到这种消息，先看看对方几点要，再想想你打算答应几点交。
+**Life Reset**　**同事说的是「明早」，你给自己定的是「马上」。** 今天再遇到这种消息，先问问对方几点要，再决定几点交。
 
-想法可以写在纸上、说出来或留在心里。和教练选好六个时间，设好闹钟，就可以关掉聊天了。用完整版且 AI 支持设置提醒时，也可以授权它代设，记得检查提醒是否生效。
+下午，同事又来问进度。这次你多问了一句「你几点要用？」对方说「明早十点」。
 
-| 什么时候回到这段对话 | 可以这样接着说 |
-| --- | --- |
-| 早晨想了一会儿 | 「我写完了，想自己留着。下午有会，帮我挑几个能停下来的时间。」 |
-| 白天又碰到类似的事 | 「同事又来问进度了。我差点回了个『马上』，这次先问了他几点要。」 |
-| 睡前 | 「今晚我陪我爸吃完了饭。明天要是老板来催，我该怎么回？」 |
+### 需要空出一整天吗？
 
-默认走完这一天。现在只有几分钟，可以直接说「先陪我看这一件事」。换了对话，带上一句上次聊到哪里就行。
+不用。醒后留 15–30 分钟想一想，和教练选好白天六个可以停一下的时间，设好提醒就可以关掉聊天。反思可以留在纸上。睡前回到同一段对话，讲讲今天发生了什么。
+
+> 今晚我陪我爸吃完了饭。但如果明天催我的是老板，我可能还是会说「马上」。
+
+于是，你和教练给明天准备了一句能用得上的回复。
+
+> 初稿已经写好了，还差两组数据要核对。我明早九点发你，赶得上吗？
+
+现在只有几分钟，可以直接说「先陪我看这一件事」。换了对话，带上一句上次聊到哪里就行。
 
 ## 一日重启怎么做？
 
@@ -121,55 +134,7 @@ $life-reset 我被裁两个月了，
 
 **隐私**　核心反思由你自己完成。默认在对话中带练，聊天记录由宿主管理。可选的本地档案为明文，保留修订历史。[隐私说明](docs/privacy.md) · [常见问题](docs/faq.md)
 
-## 安装
-
-**只需下载一个文件。** 不确定选哪个，就在下表找你用的产品，点同一行的链接。用 Codex、Claude Code 等工具，可以[查看安装目录](docs/install.md#manual-install)或[用命令安装](#用命令安装)。
-
-- [下载完整版 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)　适合 Kimi Work、WorkBuddy、百度搭子、Claude 等。解压后是一个 `life-reset` 文件夹。
-- [下载根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)　适合 TraeWork、千问 AI 平台等要求打开压缩包就看到 `SKILL.md` 的产品。与完整版功能相同。
-- [下载单文件版](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)　适合 TRAE SOLO 等只导入一个文件的产品。保留整套对话练习，不含导出脚本。若浏览器显示文字，右键点击下载链接，选「链接另存为」，保存为 `SKILL.md`。
-
-**点了没反应？** 也可以[下载仓库 ZIP](https://github.com/wispig66/life-reset-skill/archive/refs/heads/main.zip)，解压后打开 `downloads/`，从里面取出对应文件。请勿把整个仓库上传到 AI。
-
-**网页和桌面端**　按下表导入，启用后[回到第一句话](#第一次使用)。
-
-| 产品 | 怎么安装和启动 |
-| --- | --- |
-| **Kimi Work** | 桌面端「技能」里上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。输入 `/`，选 `life-reset`。 |
-| **WorkBuddy** | 「技能 → 添加技能 → 上传技能」，选[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。若要求文件夹，解压后选 `life-reset`。在「已安装」中启用。 |
-| **百度搭子** | DuMate 个人版「技能 → 安装技能 → 安装」，上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，打开技能开关。 |
-| **TraeWork** | 「插件市场 → 技能 → 上传技能」，选[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)，不解压。输入 `/`，选 `life-reset`。 |
-| **TRAE SOLO** | 下载[单文件技能](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.md)，改名为 `SKILL.md`，在「设置 → 规则和技能 → 技能 → 创建」导入。 |
-| **千问 AI 平台** | 在业务空间创建自定义技能，上传[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)，挂载到智能体，再打开该智能体。 |
-| **Claude** | 在 Plugins → Add → Upload plugin 上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，不解压。在技能列表中启用。 |
-| **ChatGPT** | 有权限的工作区在 Plugins → Skills → Add → Upload from your computer 上传[技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)。如要求首层包含 `SKILL.md`，选[根目录 ZIP](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset-flat.zip)。扫描通过后，输入 `@` 选 `life-reset`。 |
-
-**在终端或编辑器使用**　[下载技能包](https://github.com/wispig66/life-reset-skill/raw/refs/heads/main/downloads/life-reset.zip)，解压后把整个 `life-reset` 文件夹放到对应目录。也可以[用命令安装](#用命令安装)。
-
-- **Codex**　放到 `~/.agents/skills/`，在 CLI 或 IDE 里输入 `$life-reset`。
-- **Claude Code**　放到 `~/.claude/skills/`，输入 `/life-reset`。
-- **Kimi Code CLI**　放到 `~/.agents/skills/`，输入 `/skill:life-reset`。
-- **Qwen Code**　放到 `~/.qwen/skills/`，输入 `/life-reset`。
-- **OpenClaw**　在运行 Agent 的机器上，放到 `~/.openclaw/skills/`，输入 `/skill life-reset`。
-- **TRAE**　国内版放到 `~/.trae-cn/skills/`，国际版放到 `~/.trae/skills/`。在对话中说「请用 life-reset 帮我梳理目标」。
-- **CodeBuddy**　放到 `~/.codebuddy/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。
-- **Cursor、OpenCode、Gemini CLI**　放到 `~/.agents/skills/`，在对话中说「请用 life-reset 帮我梳理目标」。
-
-### 用命令安装
-
-需要 Git、Node.js 22.20 以上和 npx。在空目录运行，按提示选择你的 Agent。已经克隆过仓库，直接在仓库根目录运行最后一行。
-
-```bash
-git clone https://github.com/wispig66/life-reset-skill.git
-cd life-reset-skill
-npx skills@1.11.0 add ./skills/life-reset -g --copy
-```
-
-检查 Codex 中的文件路径是否为 `~/.agents/skills/life-reset/SKILL.md`。其他客户端同样只保留一层技能目录。启用后重新打开客户端。
-
-[全部 26 个安装目标](docs/install.md#manual-install) · [官方说明与排错](docs/install.md) · [实测范围](docs/verification.md#安装范围)
-
-装好后，[复制第一句话，开始一日重启](#第一次使用)。
+[开始我的一日重启](#第一次使用) · [按产品添加技能](docs/install.md) · [终端命令](docs/install.md#在终端安装) · [找不到技能？](docs/install.md#找不到技能怎么办)
 
 ---
 

@@ -147,12 +147,14 @@ $life-reset 我被裁两个月了，
 
 支持 Python 的完整版还可以在你确认后生成[行动清单](examples/restart/day.md)、[日历](examples/restart/day.ics)、[CSV](examples/restart/day.csv) 或 [Excel](examples/restart/day.xlsx)。这些是模拟样本。单文件版只在对话中整理计划。日历需自行导入并检查通知。
 
-**隐私**　核心反思由你自己完成。默认在对话中带练，聊天记录由宿主管理。可选的本地档案为明文，保留修订历史。[隐私说明](docs/privacy.md) · [常见问题](docs/faq.md)
+**隐私**　核心反思由你自己完成。默认在对话中带练，聊天记录由宿主管理。可选的本地档案为明文，保留修订历史。
 
-[开始我的一日重启](#第一次使用) · [按产品添加技能](docs/install.md) · [终端命令](docs/install.md#在终端安装) · [找不到技能？](docs/install.md#找不到技能怎么办)
+## 开始你的一日重启
+
+[开始训练](#第一次使用) · [使用指南](docs/install.md) · [常见问题](docs/faq.md)
 
 ---
 
-独立项目，灵感来自 [Dan Koe 原帖](https://x.com/thedankoe/status/2010751592346030461)。[方法详解](docs/methodology.md) · [纸笔练习](docs/worksheet.md) · [每周复盘](docs/tracking.md)
+灵感来自 Dan Koe 的 [How to fix your entire life in 1 day](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1)
 
-[技能源码](skills/life-reset/SKILL.md) · [验证记录](docs/verification.md) · [更新记录](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md) · [MIT](LICENSE)
+[方法论](docs/methodology.md) · [隐私说明](docs/privacy.md) · [MIT License](LICENSE)

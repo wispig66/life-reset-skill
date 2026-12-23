@@ -147,12 +147,14 @@ Bring back what you meant to do and what happened. Change one condition, then ch
 
 With Python and your confirmation, the full skill can produce a [checklist](examples/restart/day.md), [calendar](examples/restart/day.ics), [CSV](examples/restart/day.csv) or [Excel workbook](examples/restart/day.xlsx). These samples use fictional data. Import your own calendar and verify notifications. The single-file edition works in chat only.
 
-**Privacy**　Keep your reflections private. The host controls chat retention. Optional local records use plain text and retain previous revisions. [Privacy](docs/privacy.md) · [FAQ](docs/faq.md)
+**Privacy**　Keep your reflections private. The host controls chat retention. Optional local records use plain text and retain previous revisions.
 
-[Start your reset](#first-session) · [Upload a skill](docs/install.md#upload-a-skill) · [Install from a terminal](docs/install.md#command-line-install) · [Install paths](docs/install.md#manual-install)
+## Start your one-day reset
+
+[Start a session](#first-session) · [Setup guide](docs/install.md#upload-a-skill) · [FAQ](docs/faq.md)
 
 ---
 
-Independent project inspired by [Dan Koe’s article](https://x.com/thedankoe/status/2010751592346030461). [Method](docs/methodology.md) · [Worksheet](docs/worksheet.md) · [Weekly review](docs/tracking.md)
+Inspired by Dan Koe’s [How to fix your entire life in 1 day](https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1)
 
-[Skill source](skills/life-reset/SKILL.md) · [Verification](docs/verification.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
+[Methodology](docs/methodology.md) · [Privacy](docs/privacy.md) · [MIT License](LICENSE)
